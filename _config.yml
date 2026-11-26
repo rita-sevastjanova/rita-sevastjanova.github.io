@@ -20,7 +20,7 @@ publications:
     year: 2026
     doi: "https://arxiv.org/abs/2603.29322"
     type: "preprint"
-    tags: ["visualization", "explainability", "AI agents"]
+    tags: ["visualization", "explainability", "ai agents"]
   - title: "PleaSQLarify: Visual Pragmatic Repair for Natural Language Database Querying"
     authors: "R.S.M. Chan, R. Sevastjanova, M. El-Assady"
     journal: "Proc. of the 2026 CHI Conference on Human Factors in Computing Systems"
@@ -56,7 +56,7 @@ publications:
     year: 2025
     doi: "https://arxiv.org/abs/2507.18607"
     type: "preprint"
-    tags: ["explainability", "visualization", "nlp", "AI agents"]
+    tags: ["explainability", "visualization", "nlp", "ai agents"]
   - title: "LayerFlow: Layer-wise Exploration of LLM Embeddings using Uncertainty-aware Interlinked Projections"
     authors: "R. Sevastjanova, R. Gerling, T. Spinner, M. El-Assady"
     journal: "Computer Graphics Forum"

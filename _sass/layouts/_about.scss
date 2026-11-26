@@ -1,3 +1,8 @@
+#projects-section,
+#events-section {
+  display: none !important;
+}
+
 // Hide intro section when any section is displayed (outside .about block for :has() support)
 body:has(#projects-section:target) .about .intro-section,
 body:has(#events-section:target) .about .intro-section,
@@ -10,19 +15,97 @@ body:has(#resume-section:target) .about .intro-section {
 .about {
   // Intro section with modern design
   .intro-section {
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+    grid-template-areas:
+      "copy field"
+      "detail detail";
+    column-gap: 1.5rem;
+    row-gap: 1.4rem;
     align-items: center;
-    gap: 0.5rem;
-    padding: 3rem 1rem;
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-    background-color: #fafafa; // Light off-white background
-    border-radius: 12px;
+    padding: 1.2rem 0 0.2rem;
+    margin: 0 0 2rem;
+    background: transparent;
+    border-radius: 0;
     position: relative;
     overflow: visible;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
+    max-width: none;
+
+    .hero-copy {
+      grid-area: copy;
+    }
+
+    .hero-kicker {
+      margin: 0 0 0.85rem;
+      font-family: "Outfit", $sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #acacac;
+    }
+
+    .intro-headline {
+      font-family: "Outfit", $sans-serif;
+      font-size: 3.15rem;
+      font-weight: 600;
+      color: #1b1b1b;
+      margin: 0 0 1rem;
+      line-height: 1.02;
+      letter-spacing: -0.035em;
+    }
+
+    .intro-subheadline {
+      font-family: "Outfit", $sans-serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #1b1b1b;
+      margin: 0 0 1.1rem;
+      line-height: 1.45;
+      max-width: 28rem;
+    }
+
+    .intro-text {
+      font-family: "Outfit", $sans-serif;
+      font-size: 0.95rem;
+      color: #8e8e8e;
+      line-height: 1.5;
+      margin: 0 0 1.3rem;
+      max-width: 28rem;
+    }
+
+    .hero-links {
+      display: flex;
+      gap: 1.1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      li {
+        margin: 0;
+        padding: 0;
+      }
+
+      a {
+        font-family: "Outfit", $sans-serif;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #149ecc;
+        text-decoration: none;
+
+        &:hover {
+          color: #0f4e80;
+        }
+      }
+    }
+
+    .intro-top {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
     
     .intro-left {
       flex-shrink: 0;
@@ -64,18 +147,18 @@ body:has(#resume-section:target) .about .intro-section {
       }
       
       .intro-subheadline {
-        font-size: 1.3rem;
-        font-weight: bold;
-        color: #000;
-        margin: 0 0 1.2rem 0;
-        line-height: 1.3;
+        font-size: 1.12rem;
+        font-weight: 600;
+        color: #3d2430;
+        margin: 0 0 0.9rem 0;
+        line-height: 1.35;
       }
       
       .intro-text {
         font-size: 0.95rem;
         color: #000;
         line-height: 1.7;
-        margin: 0 0 1.8rem 0;
+        margin: 0 0 1.2rem 0;
         max-width: 600px;
       }
       
@@ -84,7 +167,7 @@ body:has(#resume-section:target) .about .intro-section {
         
         .intro-social-icons {
           display: flex;
-          justify-content: center;
+          justify-content: flex-start;
           gap: 0.8rem;
           list-style: none;
           padding: 0;
@@ -1123,65 +1206,270 @@ button{
   }
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+// Homepage research map: projects as bubbles
+.about .research-map {
+  display: contents;
+}
+
+.about .research-map-head {
+  text-align: center;
+  margin-bottom: 0.9rem;
+
+  h2 {
+    font-family: $serif-primary;
+    font-size: 1.15rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    color: #2c2428;
+    margin: 0 0 0.35rem;
+    border: 0;
+    padding: 0;
+  }
+
+  p {
+    margin: 0;
+    color: #6d6166;
+    font-family: $sans-serif;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+}
+
+.about .research-clusters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.about .research-cluster {
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 22px;
+  padding: 0.85rem 0.45rem 0.55rem;
+  text-align: center;
+}
+
+.about .research-cluster-label {
+  margin: 0;
+  font-family: $serif-primary;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #2c2428;
+  line-height: 1.25;
+}
+
+.about .research-cluster-skill {
+  margin: 0.28rem auto 0.15rem;
+  max-width: 16rem;
+  min-height: 2.4em;
+  font-family: $sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #6d6166;
+}
+
+.about .bubble-field {
+  grid-area: field;
+  position: relative;
+  height: 460px;
+  width: 100%;
+}
+
+.about .research-bubble {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  padding: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  color: #1b1b1b;
+  font-family: "Outfit", $sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  background:
+    radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0) 46%),
+    var(--bubble, #E7C9CF);
+  box-shadow:
+    0 10px 18px rgba(74, 42, 58, 0.1),
+    inset 0 -10px 16px rgba(90, 40, 60, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 1;
+
+  span {
+    display: block;
+    max-width: 8.2em;
+  }
+
+  &:hover,
+  &:focus-visible,
+  &.is-active {
+    z-index: 4;
+    outline: none;
+    box-shadow:
+      0 14px 26px rgba(74, 42, 58, 0.16),
+      inset 0 0 0 2px rgba(255, 255, 255, 0.9);
+  }
+
+  &:hover,
+  &:focus-visible {
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+
+  &.is-active {
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+
+  &.size-xl {
+    width: 112px;
+    height: 112px;
+    font-size: 0.82rem;
+    z-index: 1;
+  }
+
+  &.size-lg {
+    width: 90px;
+    height: 90px;
+    font-size: 0.72rem;
+    z-index: 2;
+  }
+
+  &.size-md {
+    width: 76px;
+    height: 76px;
+    font-size: 0.68rem;
+    z-index: 3;
+  }
+
+  &.size-sm {
+    width: 64px;
+    height: 64px;
+    font-size: 0.6rem;
+    z-index: 3;
+  }
+}
+
+.about .research-detail {
+  --accent: #7ed4de;
+  grid-area: detail;
+  margin: 0;
+  background: transparent;
+  border-radius: 0;
+  border: 0;
+  border-top: 1px solid #efefef;
+  padding: 1.15rem 0 0.2rem;
+  min-height: 0;
+  text-align: left;
+}
+
+.about .research-detail-kicker {
+  margin: 0 0 0.35rem;
+  font-family: "Outfit", $sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #acacac;
+}
+
+.about .research-detail-title {
+  margin: 0 0 0.35rem;
+  font-family: "Outfit", $sans-serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: #1b1b1b;
+}
+
+.about .research-detail-text {
+  margin: 0 0 0.35rem;
+  font-family: $serif-primary;
+  font-size: 1.02rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: #404040;
+  max-width: 40rem;
+}
+
+.about .research-detail-meta {
+  margin: 0 0 0.75rem;
+  font-family: "Outfit", $sans-serif;
+  font-size: 0.78rem;
+  color: #8e8e8e;
+}
+
+.about .research-detail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.about .research-detail-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.85rem;
+  border-radius: 2px;
+  background: #44c0c9;
+  color: #fff;
+  font-family: "Outfit", $sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background: #149ecc;
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about .research-bubble {
+    transition: none;
+  }
+}
+
 // Responsive design
 @media (max-width: 768px) {
   .about {
     .intro-section {
-      flex-direction: column;
-      padding: 2rem 1.5rem;
-      gap: 2rem;
-      margin-top: 3rem;
-      
-      .intro-left {
-        .intro-graphics {
-          width: 180px;
-          height: 180px;
-          
-          .intro-photo {
-            width: 160px;
-            height: 160px;
-            border-width: 6px;
-          }
-        }
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "copy"
+        "field"
+        "detail";
+      padding: 0.4rem 0 1rem;
+      margin-top: 0.5rem;
+
+      .intro-headline {
+        font-size: 2.35rem;
       }
-      
-      .intro-right {
-        padding-left: 0;
-        text-align: center;
-        
-        .intro-headline {
-          font-size: 2.5rem;
-        }
-        
-        .intro-subheadline {
-          font-size: 1.2rem;
-        }
-        
-        .intro-text {
-          font-size: 0.95rem;
-        }
-        
-        .intro-social {
-          .intro-social-icons {
-            justify-content: center;
-            gap: 0.6rem;
-          }
-        }
-        
-        .intro-buttons {
-          justify-content: center;
-          gap: 0.6rem;
-          flex-wrap: nowrap;
-          
-          .intro-button {
-            width: 65px;
-            height: 65px;
-            font-size: 0.7rem;
-          }
-        }
+
+      .intro-subheadline,
+      .intro-text {
+        max-width: none;
       }
     }
-    
+
     .profile {
       flex-direction: column;
       text-align: center;
@@ -1338,5 +1626,13 @@ button{
       width: 100%;
       max-width: 300px;
     }
+  }
+
+  .about .bubble-field {
+    height: 420px;
+  }
+
+  .about .research-detail-title {
+    font-size: 1.45rem;
   }
 }

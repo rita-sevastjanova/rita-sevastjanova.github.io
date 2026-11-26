@@ -10,6 +10,7 @@
   <!-- CSS -->
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Libre+Baskerville:400,400i,700">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
   
   <!-- Font Awesome -->
   <link rel="stylesheet" type="text/css" href="/assets/css/fontawesome-all.min.css">
@@ -26,8 +27,9 @@
   <body>
     <nav class="nav">
       <div class="nav-container">
-        <a href="/">
-          <img class="nav-logo" alt="Rita Sevastjanova" src="assets/img/profile.jpg" />
+        <a class="nav-brand" href="/">
+          <img class="nav-logo" alt="" src="assets/img/profile.jpg" />
+          <span class="nav-name">Rita Sevastjanova</span>
         </a>
         <button class="nav-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
           <span class="nav-menu-icon">
@@ -37,11 +39,8 @@
           </span>
         </button>
         <div class="nav-buttons">
-          <a href="#projects-section" class="nav-button nav-button-projects">Projects</a>
-          <a href="#events-section" class="nav-button nav-button-events">Events</a>
           <a href="#publications-section" class="nav-button nav-button-publications">Papers</a>
           <a href="#resume-section" class="nav-button nav-button-resume">Resume</a>
-          <a href="mailto:rita.sevastjanova@inf.ethz.ch" class="nav-button nav-button-contact">Contact</a>
         </div>
       </div>
     </nav>
@@ -49,54 +48,212 @@
     <main>
       <div class="about">
   <div class="intro-section">
-    <div class="intro-left">
-      <div class="intro-graphics">
-        <img class="intro-photo" alt="Rita Sevastjanova" src="assets/img/profile.jpg" />
-      </div>
+    <div class="hero-copy">
+      <p class="hero-kicker">Research</p>
+      <h1 class="intro-headline">Hi, I'm Rita Sevastjanova.</h1>
+      <p class="intro-subheadline">I build interactive visualizations to help us understand large language models.</p>
+      <p class="intro-text">Ph.D. in Computer and Information Science, University of Konstanz, 2023.</p>
+      <ul class="hero-links">
+        
+        <li><a href="mailto:rita.sevastjanova@inf.ethz.ch">Email</a></li>
+        
+        
+        <li><a href="https://www.linkedin.com/in/rita-sevastjanova-29a308149/">LinkedIn</a></li>
+        
+        
+        <li><a href="https://twitter.com/RSevastjanova">Twitter</a></li>
+        
+      </ul>
     </div>
-    <div class="intro-right">
-      <h3 class="intro-headline">Hi! I am Rita Sevastjanova.</h3>
-      <p class="intro-text">
-        I am a <strong>data analyst</strong> with a <strong>visual analytics</strong> background, specializing in <strong>human-centered explainability</strong> for<strong> large language models</strong>. My work combines computational methods with interactive visual interfaces to bridge the gap between complex model internals and human understanding.
-        <br>
-        <br>
-        I earned my Ph.D. in Natural Sciences (Computer and Information Science) at the University of Konstanz in 2023.
-      </p>
-      <div class="intro-social">
-        <ul class="intro-social-icons">
-          
-          <li>
-            <a href="mailto:rita.sevastjanova@inf.ethz.ch" title="email">
-              <span class="fa-stack fa-lg">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          
-          
-          <li>
-            <a href="https://www.linkedin.com/in/rita-sevastjanova-29a308149/" title="Follow On LinkedIn">
-              <span class="fa-stack fa-lg">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          
-          
-          <li>
-            <a href="https://twitter.com/RSevastjanova" title="Follow On Twitter">
-              <span class="fa-stack fa-lg">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          
-        </ul>
-      </div>
-    </div>
+    <section class="research-map" aria-labelledby="research-map-title">
+  <h2 id="research-map-title" class="visually-hidden">Research projects</h2>
+  <div class="bubble-field">
+    
+      
+      <button
+        type="button"
+        class="research-bubble size-xl"
+        style="left: 28%; top: 36%; --bubble: #F0B7C4;"
+        data-name="LayerFlow"
+        data-year="2025"
+        data-venue="Computer Graphics Forum"
+        data-question="How do embedding geometries shift from layer to layer, and where is that picture uncertain?"
+        data-link="https://arxiv.org/abs/2504.10504"
+        data-demo="https://layerflow.ivia.ch"
+        data-cluster="Embedding spaces">
+        <span>LayerFlow</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-lg"
+        style="left: 50%; top: 16%; --bubble: #E592A8;"
+        data-name="LMFingerprints"
+        data-year="2022"
+        data-venue="Computer Graphics Forum"
+        data-question="Which linguistic properties show up in which layer of an embedding space?"
+        data-link="https://doi.org/10.1111/cgf.14541"
+        data-demo="https://lmfingerprints.lingvis.io"
+        data-cluster="Embedding spaces">
+        <span>Fingerprints</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-md"
+        style="left: 14%; top: 62%; --bubble: #F7D6DE;"
+        data-name="Explaining Contextualization"
+        data-year="2021"
+        data-venue="ACL"
+        data-question="Why does a token’s embedding move once it sits in a sentence?"
+        data-link="https://aclanthology.org/2021.acl-long.39/"
+        data-demo="https://embeddings-explained.lingvis.io"
+        data-cluster="Embedding spaces">
+        <span>Context</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-sm"
+        style="left: 40%; top: 58%; --bubble: #D98498;"
+        data-name="Explainable Mapper"
+        data-year="2025"
+        data-venue="arXiv"
+        data-question="Can explanation agents chart the shape of an LLM embedding space?"
+        data-link="https://arxiv.org/abs/2507.18607"
+        data-demo=""
+        data-cluster="Embedding spaces">
+        <span>Mapper</span>
+      </button>
+      
+    
+      
+      <button
+        type="button"
+        class="research-bubble size-xl"
+        style="left: 68%; top: 74%; --bubble: #CDB6EE;"
+        data-name="generAItor"
+        data-year="2024"
+        data-venue="ACM TiiS"
+        data-question="What changes if you edit the generation tree instead of only the final text?"
+        data-link="https://doi.org/10.1145/3652028"
+        data-demo=""
+        data-cluster="Generation">
+        <span>generAItor</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-lg"
+        style="left: 90%; top: 56%; --bubble: #B894E0;"
+        data-name="Revealing the Unwritten"
+        data-year="2025"
+        data-venue="ACL Demo"
+        data-question="Which alternatives did beam search consider, and why were they dropped?"
+        data-link="https://aclanthology.org/2025.acl-demo.29/"
+        data-demo=""
+        data-cluster="Generation">
+        <span>Beam trees</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-md"
+        style="left: 50%; top: 86%; --bubble: #E6D8F6;"
+        data-name="Visual Comparison of Text Sequences"
+        data-year="2023"
+        data-venue="IEEE VDS"
+        data-question="How do you compare two texts a model produced from the same prompt?"
+        data-link="https://ieeexplore.ieee.org/document/10357717"
+        data-demo="https://prompt-comparison.lingvis.io"
+        data-cluster="Generation">
+        <span>Sequences</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-sm"
+        style="left: 86%; top: 84%; --bubble: #A888D4;"
+        data-name="SyntaxShap"
+        data-year="2024"
+        data-venue="ACL Findings"
+        data-question="Which syntactic choices actually drive a generated sentence?"
+        data-link="https://aclanthology.org/2024.findings-acl.270/"
+        data-demo=""
+        data-cluster="Generation">
+        <span>SyntaxShap</span>
+      </button>
+      
+    
+      
+      <button
+        type="button"
+        class="research-bubble size-xl"
+        style="left: 76%; top: 30%; --bubble: #7ED4DE;"
+        data-name="Visual Comparison of Language Model Adaptation"
+        data-year="2023"
+        data-venue="IEEE TVCG"
+        data-question="How do adapters move concepts such as sentiment and stereotypes?"
+        data-link="https://arxiv.org/abs/2208.08176"
+        data-demo="https://adapters.demo.lingvis.io"
+        data-cluster="Bias and steering">
+        <span>Adapters</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-lg"
+        style="left: 92%; top: 14%; --bubble: #5BC4D4;"
+        data-name="Personalized Language Model Selection"
+        data-year="2024"
+        data-venue="IEEE TVCG"
+        data-question="Can a gameful interface elicit which concepts a person wants a model to prefer?"
+        data-link="https://dl.acm.org/doi/10.1109/TVCG.2023.3296905"
+        data-demo=""
+        data-cluster="Bias and steering">
+        <span>Preferences</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-md"
+        style="left: 58%; top: 42%; --bubble: #B7E7EA;"
+        data-name="Concept-Level Explainability"
+        data-year="2025"
+        data-venue="arXiv"
+        data-question="Can you audit and steer a response at the level of concepts, not tokens?"
+        data-link="https://arxiv.org/abs/2505.07610"
+        data-demo=""
+        data-cluster="Bias and steering">
+        <span>Concepts</span>
+      </button>
+      
+      <button
+        type="button"
+        class="research-bubble size-sm"
+        style="left: 90%; top: 38%; --bubble: #9ADCE3;"
+        data-name="Beware the Rationalization Trap"
+        data-year="2022"
+        data-venue="IJCAI Workshop"
+        data-question="When does an explanation drift away from how people actually understand language?"
+        data-link="https://arxiv.org/pdf/2207.06897"
+        data-demo=""
+        data-cluster="Bias and steering">
+        <span>Rationalize</span>
+      </button>
+      
+    
+  </div>
+
+  <div class="research-detail" id="research-detail">
+    <p class="research-detail-kicker">The work</p>
+    <p class="research-detail-title">Select a bubble</p>
+    <p class="research-detail-text">Each circle is a research project. Select one to read the question it answers.</p>
+  </div>
+</section>
+
+<script src="/assets/js/research-map.js"></script>
+
   </div>
 
   <div class="content">
@@ -507,40 +664,6 @@
 
 
 
-<div class="publication" data-tags="ai-agents explainability visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">VACP: Visual Analytics Context Protocol</h3>
-    <div class="publication-authors">T. Stähle, P.F. Gyarmati, T. Spinner, R. Sevastjanova, D. Moritz, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">arXiv preprint arXiv:2603.29322</span>
-      <span class="publication-year">2026</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-ai-agents">AI agents</span>
-      
-      <span class="tag tag-explainability">explainability</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/abs/2603.29322" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
 <div class="publication" data-tags="nlp text-analysis visualization">
   <div class="publication-content">
     <h3 class="publication-title">PleaSQLarify: Visual Pragmatic Repair for Natural Language Database Querying</h3>
@@ -582,113 +705,11 @@
 
 <div class="publication" data-tags="ai-agents explainability visualization">
   <div class="publication-content">
-    <h3 class="publication-title">A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics</h3>
-    <div class="publication-authors">T. Stähle, S. Boyer, R. Sevastjanova, A. Narechania, M. El-Assady</div>
+    <h3 class="publication-title">VACP: Visual Analytics Context Protocol</h3>
+    <div class="publication-authors">T. Stähle, P.F. Gyarmati, T. Spinner, R. Sevastjanova, D. Moritz, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">arXiv preprint arXiv:2512.23372</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-ai-agents">ai agents</span>
-      
-      <span class="tag tag-explainability">explainability</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/abs/2512.23372" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="active-learning gamification nlp">
-  <div class="publication-content">
-    <h3 class="publication-title">Dia-Lingle: A Gamified Interface for Dialectal Data Collection</h3>
-    <div class="publication-authors">J. Sun, R. Sevastjanova, S. Ahmadi, R. Sennrich, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">Proc. of the Association for Computational Linguistics (System Demonstrations)</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-active-learning">active learning</span>
-      
-      <span class="tag tag-gamification">gamification</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://aclanthology.org/2025.acl-demo.15/" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="bias explainability nlp">
-  <div class="publication-content">
-    <h3 class="publication-title">Is General-Purpose AI Reasoning Sensitive to Data-Induced Cognitive Biases? Dynamic Benchmarking on Typical Software Engineering Dilemmas</h3>
-    <div class="publication-authors">F. Sovrano, G. Dominici, R. Sevastjanova, A. Stramiglio, A. Bacchelli</div>
-    <div class="publication-journal">
-      <span class="publication-venue">arXiv preprint arXiv:2508.11278</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-bias">bias</span>
-      
-      <span class="tag tag-explainability">explainability</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/abs/2508.11278" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="ai-agents explainability nlp visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based Explanation and Verification Agents</h3>
-    <div class="publication-authors">X. Yan, R. Sevastjanova, S. van der Ben, M. El-Assady, B. Wang</div>
-    <div class="publication-journal">
-      <span class="publication-venue">arXiv preprint arXiv:2507.18607</span>
-      <span class="publication-year">2025</span>
+      <span class="publication-venue">arXiv preprint arXiv:2603.29322</span>
+      <span class="publication-year">2026</span>
     </div>
     
     
@@ -699,8 +720,6 @@
       
       <span class="tag tag-explainability">explainability</span>
       
-      <span class="tag tag-nlp">nlp</span>
-      
       <span class="tag tag-visualization">visualization</span>
       
     </div>
@@ -708,137 +727,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://arxiv.org/abs/2507.18607" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="explainability nlp uncertainty visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">LayerFlow: Layer-wise Exploration of LLM Embeddings using Uncertainty-aware Interlinked Projections</h3>
-    <div class="publication-authors">R. Sevastjanova, R. Gerling, T. Spinner, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">Computer Graphics Forum</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-explainability">explainability</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-      <span class="tag tag-uncertainty">uncertainty</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/abs/2504.10504" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="active-learning nlp">
-  <div class="publication-content">
-    <h3 class="publication-title">A multi-cue study to the interpretation of German information-seeking and rhetorical questions</h3>
-    <div class="publication-authors">B. Braun, N. Dehé, M. Einfeldt, A. James, E. Kazak, R. Sevastjanova, K. Zahner-Ritter, E. Kazak</div>
-    <div class="publication-journal">
-      <span class="publication-venue">Laboratory Phonology 16 (1)</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-active-learning">active learning</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="bias explainability nlp">
-  <div class="publication-content">
-    <h3 class="publication-title">Concept-Level Explainability for Auditing & Steering LLM Responses</h3>
-    <div class="publication-authors">K. Amara, R. Sevastjanova, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">arXiv preprint arXiv:2505.07610</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-bias">bias</span>
-      
-      <span class="tag tag-explainability">explainability</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/abs/2505.07610" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="text-analysis visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">Finding Needles in Document Haystacks: Augmenting Serendipitous Claim Retrieval Workflows</h3>
-    <div class="publication-authors">M. Dück, S. Holter, R.S.M. Chan, R. Sevastjanova, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">Proc. of the 2025 CHI Conference on Human Factors in Computing Systems</span>
-      <span class="publication-year">2025</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-text-analysis">text analysis</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://dl.acm.org/doi/full/10.1145/3706598.3713715" title="DOI" class="publication-link" target="_blank">
+    <a href="https://arxiv.org/abs/2603.29322" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -884,13 +773,45 @@
 
 
 
-<div class="publication" data-tags="bias explainability nlp visualization">
+<div class="publication" data-tags="text-analysis visualization">
   <div class="publication-content">
-    <h3 class="publication-title">generAItor: Tree-in-the-loop Text Generation for Language Model Explainability and Adaptation</h3>
-    <div class="publication-authors">T. Spinner, R. Kehlbeck, R. Sevastjanova, T. Stähle, D.A. Keim, O. Deussen, M. El-Assady</div>
+    <h3 class="publication-title">Finding Needles in Document Haystacks: Augmenting Serendipitous Claim Retrieval Workflows</h3>
+    <div class="publication-authors">M. Dück, S. Holter, R.S.M. Chan, R. Sevastjanova, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">ACM Transactions on Interactive Intelligent Systems</span>
-      <span class="publication-year">2024</span>
+      <span class="publication-venue">Proc. of the 2025 CHI Conference on Human Factors in Computing Systems</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-text-analysis">text analysis</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://dl.acm.org/doi/full/10.1145/3706598.3713715" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="bias explainability nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">Concept-Level Explainability for Auditing & Steering LLM Responses</h3>
+    <div class="publication-authors">K. Amara, R. Sevastjanova, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">arXiv preprint arXiv:2505.07610</span>
+      <span class="publication-year">2025</span>
     </div>
     
     
@@ -903,6 +824,68 @@
       
       <span class="tag tag-nlp">nlp</span>
       
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://arxiv.org/abs/2505.07610" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="active-learning nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">A multi-cue study to the interpretation of German information-seeking and rhetorical questions</h3>
+    <div class="publication-authors">B. Braun, N. Dehé, M. Einfeldt, A. James, E. Kazak, R. Sevastjanova, K. Zahner-Ritter, E. Kazak</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Laboratory Phonology 16 (1)</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-active-learning">active learning</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="explainability nlp uncertainty visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">LayerFlow: Layer-wise Exploration of LLM Embeddings using Uncertainty-aware Interlinked Projections</h3>
+    <div class="publication-authors">R. Sevastjanova, R. Gerling, T. Spinner, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Computer Graphics Forum</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-explainability">explainability</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+      <span class="tag tag-uncertainty">uncertainty</span>
+      
       <span class="tag tag-visualization">visualization</span>
       
     </div>
@@ -910,7 +893,211 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://doi.org/10.1145/3652028" title="DOI" class="publication-link" target="_blank">
+    <a href="https://arxiv.org/abs/2504.10504" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="ai-agents explainability nlp visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based Explanation and Verification Agents</h3>
+    <div class="publication-authors">X. Yan, R. Sevastjanova, S. van der Ben, M. El-Assady, B. Wang</div>
+    <div class="publication-journal">
+      <span class="publication-venue">arXiv preprint arXiv:2507.18607</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-ai-agents">AI agents</span>
+      
+      <span class="tag tag-explainability">explainability</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://arxiv.org/abs/2507.18607" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="bias explainability nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">Is General-Purpose AI Reasoning Sensitive to Data-Induced Cognitive Biases? Dynamic Benchmarking on Typical Software Engineering Dilemmas</h3>
+    <div class="publication-authors">F. Sovrano, G. Dominici, R. Sevastjanova, A. Stramiglio, A. Bacchelli</div>
+    <div class="publication-journal">
+      <span class="publication-venue">arXiv preprint arXiv:2508.11278</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-bias">bias</span>
+      
+      <span class="tag tag-explainability">explainability</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://arxiv.org/abs/2508.11278" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="active-learning gamification nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">Dia-Lingle: A Gamified Interface for Dialectal Data Collection</h3>
+    <div class="publication-authors">J. Sun, R. Sevastjanova, S. Ahmadi, R. Sennrich, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Proc. of the Association for Computational Linguistics (System Demonstrations)</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-active-learning">active learning</span>
+      
+      <span class="tag tag-gamification">gamification</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://aclanthology.org/2025.acl-demo.15/" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="ai-agents explainability visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics</h3>
+    <div class="publication-authors">T. Stähle, S. Boyer, R. Sevastjanova, A. Narechania, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">arXiv preprint arXiv:2512.23372</span>
+      <span class="publication-year">2025</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-ai-agents">ai agents</span>
+      
+      <span class="tag tag-explainability">explainability</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://arxiv.org/abs/2512.23372" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="gamification nlp visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">Personalized Language Model Selection Through Gamified Elicitation of Contrastive Concept Preferences</h3>
+    <div class="publication-authors">R. Sevastjanova, H. Hauptmann, S. Deterding, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">IEEE Trans. on Visualization and Computer Graphics</span>
+      <span class="publication-year">2024</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-gamification">gamification</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://dl.acm.org/doi/10.1109/TVCG.2023.3296905" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="active-learning nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">The use of Active Learning systems for stimulus selection and response modelling in perception experiments</h3>
+    <div class="publication-authors">M. Einfeldt, R. Sevastjanova, K. Zahner-Ritter, E. Kazak, B. Braun</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Computer Speech & Language</span>
+      <span class="publication-year">2024</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-active-learning">active learning</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://www.sciencedirect.com/science/article/pii/S0885230823000566" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -952,12 +1139,12 @@
 
 
 
-<div class="publication" data-tags="uncertainty visualization">
+<div class="publication" data-tags="bias explainability nlp visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Feature Clock: High-Dimensional Effects in Two-Dimensional Plots</h3>
-    <div class="publication-authors">O. Ovcharenko, R. Sevastjanova, V. Boeva</div>
+    <h3 class="publication-title">generAItor: Tree-in-the-loop Text Generation for Language Model Explainability and Adaptation</h3>
+    <div class="publication-authors">T. Spinner, R. Kehlbeck, R. Sevastjanova, T. Stähle, D.A. Keim, O. Deussen, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">2024 IEEE Visualization and Visual Analytics (VIS)</span>
+      <span class="publication-venue">ACM Transactions on Interactive Intelligent Systems</span>
       <span class="publication-year">2024</span>
     </div>
     
@@ -965,7 +1152,11 @@
     <div class="publication-tags">
       
       
-      <span class="tag tag-uncertainty">uncertainty</span>
+      <span class="tag tag-bias">bias</span>
+      
+      <span class="tag tag-explainability">explainability</span>
+      
+      <span class="tag tag-nlp">nlp</span>
       
       <span class="tag tag-visualization">visualization</span>
       
@@ -974,7 +1165,39 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://arxiv.org/abs/2408.01294" title="DOI" class="publication-link" target="_blank">
+    <a href="https://doi.org/10.1145/3652028" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="explainability nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">Syntaxshap: Syntax-aware explainability method for text generation</h3>
+    <div class="publication-authors">K. Amara, R. Sevastjanova, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Findings of the Association for Computational Linguistics</span>
+      <span class="publication-year">2024</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-explainability">explainability</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://aclanthology.org/2024.findings-acl.270/" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1050,13 +1273,45 @@
 
 
 
-<div class="publication" data-tags="explainability nlp">
+<div class="publication" data-tags="uncertainty visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Syntaxshap: Syntax-aware explainability method for text generation</h3>
-    <div class="publication-authors">K. Amara, R. Sevastjanova, M. El-Assady</div>
+    <h3 class="publication-title">Feature Clock: High-Dimensional Effects in Two-Dimensional Plots</h3>
+    <div class="publication-authors">O. Ovcharenko, R. Sevastjanova, V. Boeva</div>
     <div class="publication-journal">
-      <span class="publication-venue">Findings of the Association for Computational Linguistics</span>
+      <span class="publication-venue">2024 IEEE Visualization and Visual Analytics (VIS)</span>
       <span class="publication-year">2024</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-uncertainty">uncertainty</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://arxiv.org/abs/2408.01294" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="explainability nlp visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">WEC-Explainer: A Descriptive Framework for Exploring Word Embedding Contextualization</h3>
+    <div class="publication-authors">R. Sevastjanova, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Exploring Research Opportunities for Natural Language, Text, and Data Visualization (NLVIZ) Workshop at IEEE VIS</span>
+      <span class="publication-year">2023</span>
     </div>
     
     
@@ -1067,70 +1322,6 @@
       
       <span class="tag tag-nlp">nlp</span>
       
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://aclanthology.org/2024.findings-acl.270/" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="active-learning nlp">
-  <div class="publication-content">
-    <h3 class="publication-title">The use of Active Learning systems for stimulus selection and response modelling in perception experiments</h3>
-    <div class="publication-authors">M. Einfeldt, R. Sevastjanova, K. Zahner-Ritter, E. Kazak, B. Braun</div>
-    <div class="publication-journal">
-      <span class="publication-venue">Computer Speech & Language</span>
-      <span class="publication-year">2024</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-active-learning">active learning</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://www.sciencedirect.com/science/article/pii/S0885230823000566" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="gamification nlp visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">Personalized Language Model Selection Through Gamified Elicitation of Contrastive Concept Preferences</h3>
-    <div class="publication-authors">R. Sevastjanova, H. Hauptmann, S. Deterding, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">IEEE Trans. on Visualization and Computer Graphics</span>
-      <span class="publication-year">2024</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-gamification">gamification</span>
-      
-      <span class="tag tag-nlp">nlp</span>
-      
       <span class="tag tag-visualization">visualization</span>
       
     </div>
@@ -1138,39 +1329,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://dl.acm.org/doi/10.1109/TVCG.2023.3296905" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="text-analysis visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">MediCoSpace: Visual Decision-Support for Doctor-Patient Consultations Using Medical Concept Spaces from EHRs</h3>
-    <div class="publication-authors">S. van der Linden, R. Sevastjanova, M. Funk, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">ACM Trans. on Management Information Systems</span>
-      <span class="publication-year">2023</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-text-analysis">text analysis</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://doi.org/10.1145/3564275" title="DOI" class="publication-link" target="_blank">
+    <a href="https://cdn.ivia.ch/publications/pdf/2023sevastjanovawecexplainer.pdf" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1244,18 +1403,52 @@
 
 
 
-<div class="publication" data-tags="explainability nlp visualization">
+<div class="publication" data-tags="text-analysis visualization">
   <div class="publication-content">
-    <h3 class="publication-title">WEC-Explainer: A Descriptive Framework for Exploring Word Embedding Contextualization</h3>
-    <div class="publication-authors">R. Sevastjanova, M. El-Assady</div>
+    <h3 class="publication-title">MediCoSpace: Visual Decision-Support for Doctor-Patient Consultations Using Medical Concept Spaces from EHRs</h3>
+    <div class="publication-authors">S. van der Linden, R. Sevastjanova, M. Funk, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">Exploring Research Opportunities for Natural Language, Text, and Data Visualization (NLVIZ) Workshop at IEEE VIS</span>
+      <span class="publication-venue">ACM Trans. on Management Information Systems</span>
       <span class="publication-year">2023</span>
     </div>
     
     
     <div class="publication-tags">
       
+      
+      <span class="tag tag-text-analysis">text analysis</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://doi.org/10.1145/3564275" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="bias explainability nlp visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">Visual Comparison of Language Model Adaptation</h3>
+    <div class="publication-authors">R. Sevastjanova, E. Cakmak, S. Ravfogel, R. Cotterell, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">IEEE Trans. on Visualization and Computer Graphics</span>
+      <span class="publication-year">2022</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-bias">bias</span>
       
       <span class="tag tag-explainability">explainability</span>
       
@@ -1268,7 +1461,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://cdn.ivia.ch/publications/pdf/2023sevastjanovawecexplainer.pdf" title="DOI" class="publication-link" target="_blank">
+    <a href="https://arxiv.org/abs/2208.08176" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1404,20 +1597,18 @@
 
 
 
-<div class="publication" data-tags="bias explainability nlp visualization">
+<div class="publication" data-tags="explainability nlp visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Visual Comparison of Language Model Adaptation</h3>
-    <div class="publication-authors">R. Sevastjanova, E. Cakmak, S. Ravfogel, R. Cotterell, M. El-Assady</div>
+    <h3 class="publication-title">Explaining Contextualization in Language Models using Visual Analytics</h3>
+    <div class="publication-authors">R. Sevastjanova, A.-L. Kalouli, C. Beck, H. Hauptmann, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">IEEE Trans. on Visualization and Computer Graphics</span>
-      <span class="publication-year">2022</span>
+      <span class="publication-venue">Proc. of the Association for Computational Linguistics</span>
+      <span class="publication-year">2021</span>
     </div>
     
     
     <div class="publication-tags">
       
-      
-      <span class="tag tag-bias">bias</span>
       
       <span class="tag tag-explainability">explainability</span>
       
@@ -1430,7 +1621,101 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://arxiv.org/abs/2208.08176" title="DOI" class="publication-link" target="_blank">
+    <a href="https://aclanthology.org/2021.acl-long.39/" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="text-analysis visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">CommAID: Visual Analytics for Communication Analysis through Interactive Dynamics Modeling</h3>
+    <div class="publication-authors">M.T. Fischer, D. Seebacher, R. Sevastjanova, D.A. Keim, M. El-Assady</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Computer Graphics Forum</span>
+      <span class="publication-year">2021</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-text-analysis">text analysis</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://arxiv.org/abs/2106.06334" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="active-learning nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">Reliable Estimates of Interpretable Cue Effects with Active Learning in Psycholinguistic Research</h3>
+    <div class="publication-authors">M. Einfeldt, R. Sevastjanova, K. Zahner-Ritter, E. Kazak, B. Braun</div>
+    <div class="publication-journal">
+      <span class="publication-venue">Interspeech 2021</span>
+      <span class="publication-year">2021</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-active-learning">active learning</span>
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://www.isca-archive.org/interspeech_2021/einfeldt21_interspeech.pdf" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
+<div class="publication" data-tags="nlp">
+  <div class="publication-content">
+    <h3 class="publication-title">Is that Really a Question?: Going beyond Factoid Questions in NLP</h3>
+    <div class="publication-authors">A.-L. Kalouli, R. Kehlbeck, R. Sevastjanova, O. Deussen, D.A. Keim, M. Butt</div>
+    <div class="publication-journal">
+      <span class="publication-venue">14th Int. Conf. on Computational Semantics: IWCS 2021</span>
+      <span class="publication-year">2021</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-nlp">nlp</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://aclanthology.org/2021.iwcs-1.13/" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1476,29 +1761,29 @@
 
 
 
-<div class="publication" data-tags="active-learning nlp">
+<div class="publication" data-tags="gamification visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Reliable Estimates of Interpretable Cue Effects with Active Learning in Psycholinguistic Research</h3>
-    <div class="publication-authors">M. Einfeldt, R. Sevastjanova, K. Zahner-Ritter, E. Kazak, B. Braun</div>
+    <h3 class="publication-title">Shall we play? – Extending the Visual Analytics Design Space through Gameful Design Concepts</h3>
+    <div class="publication-authors">R. Sevastjanova, H. Schäfer, J. Bernard, D. Keim, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">Interspeech 2021</span>
-      <span class="publication-year">2021</span>
+      <span class="publication-venue">MLUI 2019: Machine Learning from User Interactions for Visualization and Analytics, IEEE VIS Workshop</span>
+      <span class="publication-year">2019</span>
     </div>
     
     
     <div class="publication-tags">
       
       
-      <span class="tag tag-active-learning">active learning</span>
+      <span class="tag tag-gamification">gamification</span>
       
-      <span class="tag tag-nlp">nlp</span>
+      <span class="tag tag-visualization">visualization</span>
       
     </div>
     
   </div>
   <div class="publication-links">
     
-    <a href="https://www.isca-archive.org/interspeech_2021/einfeldt21_interspeech.pdf" title="DOI" class="publication-link" target="_blank">
+    <a href="https://ieeexplore.ieee.org/document/10075563" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1510,11 +1795,11 @@
 
 <div class="publication" data-tags="text-analysis visualization">
   <div class="publication-content">
-    <h3 class="publication-title">CommAID: Visual Analytics for Communication Analysis through Interactive Dynamics Modeling</h3>
-    <div class="publication-authors">M.T. Fischer, D. Seebacher, R. Sevastjanova, D.A. Keim, M. El-Assady</div>
+    <h3 class="publication-title">Visual Analytics of Conversational Dynamics</h3>
+    <div class="publication-authors">D. Seebacher, M.T. Fischer, R. Sevastjanova, D.A. Keim, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">Computer Graphics Forum</span>
-      <span class="publication-year">2021</span>
+      <span class="publication-venue">EuroVis Workshop on Visual Analytics (EuroVA)</span>
+      <span class="publication-year">2019</span>
     </div>
     
     
@@ -1530,7 +1815,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://arxiv.org/abs/2106.06334" title="DOI" class="publication-link" target="_blank">
+    <a href="https://arxiv.org/pdf/2105.04897" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1540,22 +1825,20 @@
 
 
 
-<div class="publication" data-tags="explainability nlp visualization">
+<div class="publication" data-tags="text-analysis visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Explaining Contextualization in Language Models using Visual Analytics</h3>
-    <div class="publication-authors">R. Sevastjanova, A.-L. Kalouli, C. Beck, H. Hauptmann, M. El-Assady</div>
+    <h3 class="publication-title">VIANA: Visual Interactive Annotation of Argumentation</h3>
+    <div class="publication-authors">F. Sperrle, R. Sevastjanova, R. Kehlbeck, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">Proc. of the Association for Computational Linguistics</span>
-      <span class="publication-year">2021</span>
+      <span class="publication-venue">2019 IEEE Conf. on Visual Analytics Science and Technology (VAST)</span>
+      <span class="publication-year">2019</span>
     </div>
     
     
     <div class="publication-tags">
       
       
-      <span class="tag tag-explainability">explainability</span>
-      
-      <span class="tag tag-nlp">nlp</span>
+      <span class="tag tag-text-analysis">text analysis</span>
       
       <span class="tag tag-visualization">visualization</span>
       
@@ -1564,37 +1847,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://aclanthology.org/2021.acl-long.39/" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="nlp">
-  <div class="publication-content">
-    <h3 class="publication-title">Is that Really a Question?: Going beyond Factoid Questions in NLP</h3>
-    <div class="publication-authors">A.-L. Kalouli, R. Kehlbeck, R. Sevastjanova, O. Deussen, D.A. Keim, M. Butt</div>
-    <div class="publication-journal">
-      <span class="publication-venue">14th Int. Conf. on Computational Semantics: IWCS 2021</span>
-      <span class="publication-year">2021</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-nlp">nlp</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://aclanthology.org/2021.iwcs-1.13/" title="DOI" class="publication-link" target="_blank">
+    <a href="https://arxiv.org/abs/1907.12413" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1638,70 +1891,6 @@
 
 
 
-<div class="publication" data-tags="text-analysis visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">Visual Analytics of Conversational Dynamics</h3>
-    <div class="publication-authors">D. Seebacher, M.T. Fischer, R. Sevastjanova, D.A. Keim, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">EuroVis Workshop on Visual Analytics (EuroVA)</span>
-      <span class="publication-year">2019</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-text-analysis">text analysis</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/pdf/2105.04897" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="gamification visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">Shall we play? – Extending the Visual Analytics Design Space through Gameful Design Concepts</h3>
-    <div class="publication-authors">R. Sevastjanova, H. Schäfer, J. Bernard, D. Keim, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">MLUI 2019: Machine Learning from User Interactions for Visualization and Analytics, IEEE VIS Workshop</span>
-      <span class="publication-year">2019</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-gamification">gamification</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://ieeexplore.ieee.org/document/10075563" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
 <div class="publication" data-tags="visualization">
   <div class="publication-content">
     <h3 class="publication-title">NEAT-Novel Emergency Analysis Tool</h3>
@@ -1723,70 +1912,6 @@
   <div class="publication-links">
     
     <a href="https://ieeexplore.ieee.org/document/8986900" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="text-analysis visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">VIANA: Visual Interactive Annotation of Argumentation</h3>
-    <div class="publication-authors">F. Sperrle, R. Sevastjanova, R. Kehlbeck, M. El-Assady</div>
-    <div class="publication-journal">
-      <span class="publication-venue">2019 IEEE Conf. on Visual Analytics Science and Technology (VAST)</span>
-      <span class="publication-year">2019</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-text-analysis">text analysis</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://arxiv.org/abs/1907.12413" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="text-analysis visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">LTMA: Layered Topic Matching for the Comparative Exploration, Evaluation, and Refinement of Topic Modeling Results</h3>
-    <div class="publication-authors">M. El-Assady, F. Sperrle, R. Sevastjanova, M. Sedlmair, D. Keim</div>
-    <div class="publication-journal">
-      <span class="publication-venue">2018 Int. Symposium on Big Data Visual and Immersive Analytics (BDVA)</span>
-      <span class="publication-year">2018</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-text-analysis">text analysis</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://ieeexplore.ieee.org/document/8534018" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1828,12 +1953,44 @@
 
 
 
+<div class="publication" data-tags="text-analysis visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">LTMA: Layered Topic Matching for the Comparative Exploration, Evaluation, and Refinement of Topic Modeling Results</h3>
+    <div class="publication-authors">M. El-Assady, F. Sperrle, R. Sevastjanova, M. Sedlmair, D. Keim</div>
+    <div class="publication-journal">
+      <span class="publication-venue">2018 Int. Symposium on Big Data Visual and Immersive Analytics (BDVA)</span>
+      <span class="publication-year">2018</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-text-analysis">text analysis</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://ieeexplore.ieee.org/document/8534018" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
+
 <div class="publication" data-tags="explainability visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Minions, Sheep, and Fruits: Metaphorical Narratives to Explain Artificial Intelligence and Build Trust</h3>
-    <div class="publication-authors">W. Jentner, R. Sevastjanova, F. Stoffel, D.A. Keim, J. Bernard, M. El-Assady</div>
+    <h3 class="publication-title">Going beyond Visualization: Verbalization as Complementary Medium to Explain Machine Learning Models</h3>
+    <div class="publication-authors">R. Sevastjanova, F. Beck, B. Ell, C. Turkay, R. Henkin, M. Butt, D.A. Keim, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">Workshop on Visualization for AI Explainability at IEEE</span>
+      <span class="publication-venue">Workshop on Visualization for AI Explainability at IEEE VIS</span>
       <span class="publication-year">2018</span>
     </div>
     
@@ -1850,7 +2007,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://kops.uni-konstanz.de/server/api/core/bitstreams/d56d406e-49af-4aba-ad1d-937ed08af89d/content" title="DOI" class="publication-link" target="_blank">
+    <a href="https://cdn.ivia.ch/publications/pdf/2018sevastjanovagoing.pdf" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1894,10 +2051,10 @@
 
 <div class="publication" data-tags="explainability visualization">
   <div class="publication-content">
-    <h3 class="publication-title">Going beyond Visualization: Verbalization as Complementary Medium to Explain Machine Learning Models</h3>
-    <div class="publication-authors">R. Sevastjanova, F. Beck, B. Ell, C. Turkay, R. Henkin, M. Butt, D.A. Keim, M. El-Assady</div>
+    <h3 class="publication-title">Minions, Sheep, and Fruits: Metaphorical Narratives to Explain Artificial Intelligence and Build Trust</h3>
+    <div class="publication-authors">W. Jentner, R. Sevastjanova, F. Stoffel, D.A. Keim, J. Bernard, M. El-Assady</div>
     <div class="publication-journal">
-      <span class="publication-venue">Workshop on Visualization for AI Explainability at IEEE VIS</span>
+      <span class="publication-venue">Workshop on Visualization for AI Explainability at IEEE</span>
       <span class="publication-year">2018</span>
     </div>
     
@@ -1914,39 +2071,7 @@
   </div>
   <div class="publication-links">
     
-    <a href="https://cdn.ivia.ch/publications/pdf/2018sevastjanovagoing.pdf" title="DOI" class="publication-link" target="_blank">
-      <i class="fa fa-external-link-alt"></i>
-    </a>
-    
-    
-  </div>
-</div>
-
-
-
-<div class="publication" data-tags="text-analysis visualization">
-  <div class="publication-content">
-    <h3 class="publication-title">Progressive Learning of Topic Modeling Parameters: A Visual Analytics Framework</h3>
-    <div class="publication-authors">M. El-Assady, R. Sevastjanova, F. Sperrle, D. Keim, C. Collins</div>
-    <div class="publication-journal">
-      <span class="publication-venue">IEEE Trans. on Visualization and Computer Graphics</span>
-      <span class="publication-year">2017</span>
-    </div>
-    
-    
-    <div class="publication-tags">
-      
-      
-      <span class="tag tag-text-analysis">text analysis</span>
-      
-      <span class="tag tag-visualization">visualization</span>
-      
-    </div>
-    
-  </div>
-  <div class="publication-links">
-    
-    <a href="https://ieeexplore.ieee.org/document/8019825" title="DOI" class="publication-link" target="_blank">
+    <a href="https://kops.uni-konstanz.de/server/api/core/bitstreams/d56d406e-49af-4aba-ad1d-937ed08af89d/content" title="DOI" class="publication-link" target="_blank">
       <i class="fa fa-external-link-alt"></i>
     </a>
     
@@ -1989,6 +2114,38 @@
 </div>
 
 
+
+<div class="publication" data-tags="text-analysis visualization">
+  <div class="publication-content">
+    <h3 class="publication-title">Progressive Learning of Topic Modeling Parameters: A Visual Analytics Framework</h3>
+    <div class="publication-authors">M. El-Assady, R. Sevastjanova, F. Sperrle, D. Keim, C. Collins</div>
+    <div class="publication-journal">
+      <span class="publication-venue">IEEE Trans. on Visualization and Computer Graphics</span>
+      <span class="publication-year">2017</span>
+    </div>
+    
+    
+    <div class="publication-tags">
+      
+      
+      <span class="tag tag-text-analysis">text analysis</span>
+      
+      <span class="tag tag-visualization">visualization</span>
+      
+    </div>
+    
+  </div>
+  <div class="publication-links">
+    
+    <a href="https://ieeexplore.ieee.org/document/8019825" title="DOI" class="publication-link" target="_blank">
+      <i class="fa fa-external-link-alt"></i>
+    </a>
+    
+    
+  </div>
+</div>
+
+
       </div>
     </div>
     
@@ -2010,7 +2167,7 @@
     </main>
     <footer>
       <span>
-        &copy; <time datetime="2026-04-11 14:10:54 +0200">2026</time> Rita Sevastjanova. <a href="https://github.com/kssim/about-portfolio/">A.P</a> theme by kssim.
+        &copy; <time datetime="2026-11-26 16:30:46 +0000">2026</time> Rita Sevastjanova. <a href="https://github.com/kssim/about-portfolio/">A.P</a> theme by kssim.
       </span>
     </footer>
     

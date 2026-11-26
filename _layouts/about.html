@@ -4,54 +4,24 @@ layout: base
 
 <div class="about">
   <div class="intro-section">
-    <div class="intro-left">
-      <div class="intro-graphics">
-        <img class="intro-photo" alt="{{ site.author.name }}" src="{{ site.author.selfie }}" />
-      </div>
+    <div class="hero-copy">
+      <p class="hero-kicker">Research</p>
+      <h1 class="intro-headline">Hi, I'm Rita Sevastjanova.</h1>
+      <p class="intro-subheadline">I build interactive visualizations to help us understand large language models.</p>
+      <p class="intro-text">Ph.D. in Computer and Information Science, University of Konstanz, 2023.</p>
+      <ul class="hero-links">
+        {% if site.social.email %}
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+        {% endif %}
+        {% if site.social.linkedin %}
+        <li><a href="{{ site.social.linkedin }}">LinkedIn</a></li>
+        {% endif %}
+        {% if site.social.twitter %}
+        <li><a href="https://twitter.com/{{ site.social.twitter }}">Twitter</a></li>
+        {% endif %}
+      </ul>
     </div>
-    <div class="intro-right">
-      <h3 class="intro-headline">Hi! I am Rita Sevastjanova.</h3>
-      <p class="intro-text">
-        I am a <strong>data analyst</strong> with a <strong>visual analytics</strong> background, specializing in <strong>human-centered explainability</strong> for<strong> large language models</strong>. My work combines computational methods with interactive visual interfaces to bridge the gap between complex model internals and human understanding.
-        <br>
-        <br>
-        I earned my Ph.D. in Natural Sciences (Computer and Information Science) at the University of Konstanz in 2023.
-      </p>
-      <div class="intro-social">
-        <ul class="intro-social-icons">
-          {% if site.social.email %}
-          <li>
-            <a href="mailto:{{ site.author.email }}" title="email">
-              <span class="fa-stack fa-lg">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.social.linkedin %}
-          <li>
-            <a href="{{ site.social.linkedin }}" title="{{ site.social.default_txt }} LinkedIn">
-              <span class="fa-stack fa-lg">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-          {% if site.social.twitter %}
-          <li>
-            <a href="https://twitter.com/{{ site.social.twitter }}" title="{{ site.social.default_txt }} Twitter">
-              <span class="fa-stack fa-lg">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
-              </span>
-            </a>
-          </li>
-          {% endif %}
-        </ul>
-      </div>
-    </div>
+    {% include research_map.html %}
   </div>
 
   <div class="content">

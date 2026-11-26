@@ -7,17 +7,17 @@
 main {
   display: block;
   margin: 0 auto;
-  max-width: 900px;
-  width: 80%;
-  padding-top: 90px; // Add padding to account for fixed header
+  max-width: 1120px;
+  width: 88%;
+  padding-top: 84px;
 }
 
 footer,
 .nav-container {
   display: block;
   margin: 0 auto;
-  max-width: 900px;
-  width: 80%;
+  max-width: 1120px;
+  width: 88%;
 }
 
 .nav {
@@ -27,9 +27,9 @@ footer,
   right: 0;
   background-color: #fff;
   z-index: 1000;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: none;
   overflow: visible;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 2px solid #7ed4de;
 
   &-container {
     margin: 0.8rem auto;
@@ -52,16 +52,32 @@ footer,
     }
   }
 
+  &-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    text-decoration: none;
+    color: #1b1b1b;
+  }
+
+  &-name {
+    font-family: "Outfit", $sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: -0.02em;
+    color: #1b1b1b;
+  }
+
   &-logo {
     @include transition(all .3s ease-out);
-    width: 50px;
-    height: 50px;
+    width: 36px;
+    height: 36px;
     border-radius: 50%;
     object-fit: cover;
     display: inline-block;
     margin: 0;
-    border: 2px solid rgba(255, 255, 255, 0.8);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 0;
+    box-shadow: none;
 
     &:hover,
     &:focus {
@@ -127,20 +143,21 @@ footer,
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0.5rem 1rem;
-    color: #000000 !important;
+    padding: 0.45rem 0.7rem;
+    color: #1b1b1b !important;
     font-weight: 500;
-    font-size: 0.9rem;
+    font-size: 0.72rem;
     text-decoration: none;
-    transition: all 0.2s ease;
-    font-family: $sans-serif;
-    letter-spacing: 0.2px;
+    transition: color 0.2s ease;
+    font-family: "Outfit", $sans-serif;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
     background: transparent;
     border: none;
 
     &:hover {
-      color: #333333 !important;
-      opacity: 0.8;
+      color: #149ecc !important;
+      opacity: 1;
     }
 
     &:active {
@@ -249,8 +266,8 @@ footer,
     }
 
     &-logo {
-      width: 45px;
-      height: 45px;
+      width: 36px;
+      height: 36px;
     }
 
     &-buttons {

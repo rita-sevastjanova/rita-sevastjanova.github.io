@@ -6,8 +6,9 @@
   <body>
     <nav class="nav">
       <div class="nav-container">
-        <a href="{{ site.baseurl }}/">
-          <img class="nav-logo" alt="{{ site.author.name }}" src="{{ site.author.selfie }}" />
+        <a class="nav-brand" href="{{ site.baseurl }}/">
+          <img class="nav-logo" alt="" src="{{ site.author.selfie }}" />
+          <span class="nav-name">{{ site.author.name }}</span>
         </a>
         <button class="nav-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
           <span class="nav-menu-icon">
@@ -17,11 +18,8 @@
           </span>
         </button>
         <div class="nav-buttons">
-          <a href="#projects-section" class="nav-button nav-button-projects">Projects</a>
-          <a href="#events-section" class="nav-button nav-button-events">Events</a>
           <a href="#publications-section" class="nav-button nav-button-publications">Papers</a>
           <a href="#resume-section" class="nav-button nav-button-resume">Resume</a>
-          <a href="mailto:{{ site.author.email }}" class="nav-button nav-button-contact">Contact</a>
         </div>
       </div>
     </nav>
