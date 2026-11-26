@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rita Sevastjanova</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="#home" data-view="home">
+          <img src="/img/profile.jpg" alt="" />
+          <span>Rita Sevastjanova</span>
+        </a>
+        <button class="menu" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="#papers" data-view="papers">Papers</a>
+          <a href="#resume" data-view="resume">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="view">
+        <div class="hero">
+          <img class="portrait" src="/img/profile.jpg" alt="Rita Sevastjanova" />
+          <div class="hero-copy">
+            <h1>Hi, I'm Rita Sevastjanova.</h1>
+            <p class="lede">I create interactive tools that make LLMs easier to explore, understand, and interact with.</p>
+            <p class="meta">PostDoc at the Interactive Visualization and Intelligence Augmentation Lab at ETH Zurich.<br>Ph.D. in Computer and Information Science, University of Konstanz, 2023.</p>
+            <ul class="links">
+              <li><a href="mailto:rita.sevastjanova@inf.ethz.ch">Email</a></li>
+              <li><a href="https://www.linkedin.com/in/rita-sevastjanova-29a308149/">LinkedIn</a></li>
+              <li><a href="https://twitter.com/RSevastjanova">Twitter</a></li>
+            </ul>
+          </div>
+        </div>
+        <figure class="focus" hidden>
+            <svg viewBox="0 42 412 252" role="img" aria-label="A person and a model. The model opens to show its internals, and arrows show human-AI communication, intent clarification, and model outputs.">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                  <path d="M0 1 L9 5 L0 9 Z" fill="#1b1b1b" />
+                </marker>
+                <clipPath id="box-lid" clipPathUnits="objectBoundingBox">
+                  <polygon points="0.500,0.068 0.846,0.260 0.785,0.297 0.746,0.320 0.705,0.344 0.664,0.367 0.623,0.391 0.602,0.391 0.523,0.332 0.500,0.316 0.477,0.332 0.398,0.391 0.377,0.391 0.336,0.367 0.295,0.344 0.254,0.320 0.215,0.297 0.154,0.260" />
+                </clipPath>
+                <clipPath id="box-body" clipPathUnits="objectBoundingBox" clip-rule="evenodd">
+                  <path d="M0 0 H1 V1 H0 Z M0.500 0.068 L0.846 0.260 L0.785 0.297 L0.746 0.320 L0.705 0.344 L0.664 0.367 L0.623 0.391 L0.602 0.391 L0.523 0.332 L0.500 0.316 L0.477 0.332 L0.398 0.391 L0.377 0.391 L0.336 0.367 L0.295 0.344 L0.254 0.320 L0.215 0.297 L0.154 0.260 Z" />
+                </clipPath>
+              </defs>
+
+              <text class="note note-in" x="328" y="128" text-anchor="start">Model internals</text>
+
+              <image href="/img/woman.png" x="0" y="104" width="100" height="100" />
+
+              <g class="lid">
+                <image clip-path="url(#box-lid)" href="/img/ai-model.png" x="216" y="96" width="117" height="117" />
+              </g>
+              <g class="base">
+                <image clip-path="url(#box-body)" href="/img/ai-model.png" x="216" y="96" width="117" height="117" />
+              </g>
+
+              <text class="note note-comm" x="158" y="124" text-anchor="middle">Human-AI</text>
+              <text class="note note-comm" x="158" y="140" text-anchor="middle">communication</text>
+              <path class="link draw draw-comm" pathLength="100" d="M90 154 H226" />
+              <text class="note note-intent" x="158" y="172" text-anchor="middle">Human intent</text>
+              <text class="note note-intent" x="158" y="188" text-anchor="middle">clarification</text>
+
+              <path class="link draw draw-out" pathLength="100" marker-end="url(#arrow)" d="M275 206 V228" />
+              <text class="stream" x="275" y="244" text-anchor="start"></text>
+              <text class="note note-out" x="286" y="221" text-anchor="start">Model outputs</text>
+            </svg>
+        </figure>
+        <section class="directions" aria-labelledby="directions-title">
+          <h2 id="directions-title">Featured projects</h2>
+          <div id="direction-list"></div>
+        </section>
+        <section class="spotlight" aria-labelledby="aotf-title">
+          <a href="https://aotf.ivia.ch/" target="_blank" rel="noopener">
+            <div class="spotlight-copy">
+              <span class="spotlight-rule"></span>
+              <h2 id="aotf-title">Artefacts of the Future</h2>
+              <p>Seven speculative artefacts from a future of medicine. Talk with each sculpture and trace the ethical questions it raises.</p>
+              <span class="spotlight-cta">Talk with the artefacts</span>
+            </div>
+            <div class="spotlight-art">
+              <img src="/img/aotf/overview.jpg?v=2" alt="Overview of the seven Artefacts of the Future" />
+            </div>
+          </a>
+        </section>
+        <section class="featured" aria-labelledby="events-title">
+          <p class="kicker" id="events-title">Featured talks and panels</p>
+          <div id="event-cards" class="cards event-cards"></div>
+        </section>
+      </section>
+
+      <section id="papers" class="view" hidden>
+        <header class="page-head">
+          <p class="kicker">Publications</p>
+          <h1>Papers</h1>
+        </header>
+        <div id="paper-filters" class="filters"></div>
+        <div id="paper-list" class="paper-list"></div>
+      </section>
+
+      <section id="resume" class="view" hidden>
+        <header class="page-head">
+          <p class="kicker">Curriculum vitae</p>
+          <h1>Resume</h1>
+          <a class="button" href="/img/Rita_Sevastjanova_CV-2026.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </header>
+        <iframe class="resume-frame" src="/img/Rita_Sevastjanova_CV-2026.pdf" title="Resume"></iframe>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> Rita Sevastjanova</span>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,624 @@
+[
+  {
+    "title": "Let Me Clarify: Interactive Modeling of Soft Attributes",
+    "authors": "S. Holter, R. Sevastjanova, M. Benk, M. El-Assady",
+    "journal": "arXiv preprint arXiv:2610.20227",
+    "year": 2026,
+    "doi": "https://arxiv.org/abs/2610.20227",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "text analysis"
+    ],
+    "figure": "/img/papers/let-me-clarify.png"
+  },
+  {
+    "title": "VACP: Visual Analytics Context Protocol",
+    "authors": "T. Stähle, P.F. Gyarmati, T. Spinner, R. Sevastjanova, D. Moritz, M. El-Assady",
+    "journal": "arXiv preprint arXiv:2603.29322",
+    "year": 2026,
+    "doi": "https://arxiv.org/abs/2603.29322",
+    "award": "",
+    "tags": [
+      "visualization",
+      "explainability",
+      "ai agents"
+    ],
+    "figure": "/img/papers/p00.jpg"
+  },
+  {
+    "title": "PleaSQLarify: Visual Pragmatic Repair for Natural Language Database Querying",
+    "authors": "R.S.M. Chan, R. Sevastjanova, M. El-Assady",
+    "journal": "Proc. of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "year": 2026,
+    "doi": "https://arxiv.org/abs/2603.01795",
+    "award": "Best Paper Award, CHI 2026",
+    "tags": [
+      "visualization",
+      "nlp",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p01.jpg"
+  },
+  {
+    "title": "A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics",
+    "authors": "T. Stähle, S. Boyer, R. Sevastjanova, A. Narechania, M. El-Assady",
+    "journal": "arXiv preprint arXiv:2512.23372",
+    "year": 2025,
+    "doi": "https://arxiv.org/abs/2512.23372",
+    "award": "",
+    "tags": [
+      "visualization",
+      "explainability",
+      "ai agents"
+    ],
+    "figure": "/img/papers/p02.jpg"
+  },
+  {
+    "title": "Dia-Lingle: A Gamified Interface for Dialectal Data Collection",
+    "authors": "J. Sun, R. Sevastjanova, S. Ahmadi, R. Sennrich, M. El-Assady",
+    "journal": "Proc. of the Association for Computational Linguistics (System Demonstrations)",
+    "year": 2025,
+    "doi": "https://aclanthology.org/2025.acl-demo.15/",
+    "award": "",
+    "tags": [
+      "active learning",
+      "gamification",
+      "nlp"
+    ],
+    "figure": "/img/papers/p03.jpg"
+  },
+  {
+    "title": "Is General-Purpose AI Reasoning Sensitive to Data-Induced Cognitive Biases? Dynamic Benchmarking on Typical Software Engineering Dilemmas",
+    "authors": "F. Sovrano, G. Dominici, R. Sevastjanova, A. Stramiglio, A. Bacchelli",
+    "journal": "arXiv preprint arXiv:2508.11278",
+    "year": 2025,
+    "doi": "https://arxiv.org/abs/2508.11278",
+    "award": "",
+    "tags": [
+      "bias",
+      "nlp",
+      "explainability"
+    ],
+    "figure": "/img/papers/p04.jpg"
+  },
+  {
+    "title": "Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based Explanation and Verification Agents",
+    "authors": "X. Yan, R. Sevastjanova, S. van der Ben, M. El-Assady, B. Wang",
+    "journal": "arXiv preprint arXiv:2507.18607",
+    "year": 2025,
+    "doi": "https://arxiv.org/abs/2507.18607",
+    "award": "",
+    "tags": [
+      "explainability",
+      "visualization",
+      "nlp",
+      "ai agents"
+    ],
+    "figure": "/img/explainable-mapper.jpg"
+  },
+  {
+    "title": "LayerFlow: Layer-wise Exploration of LLM Embeddings using Uncertainty-aware Interlinked Projections",
+    "authors": "R. Sevastjanova, R. Gerling, T. Spinner, M. El-Assady",
+    "journal": "Computer Graphics Forum",
+    "year": 2025,
+    "doi": "https://arxiv.org/abs/2504.10504",
+    "award": "",
+    "tags": [
+      "uncertainty",
+      "visualization",
+      "nlp",
+      "explainability"
+    ],
+    "figure": "/img/layerflow.png"
+  },
+  {
+    "title": "A multi-cue study to the interpretation of German information-seeking and rhetorical questions",
+    "authors": "B. Braun, N. Dehé, M. Einfeldt, A. James, E. Kazak, R. Sevastjanova, K. Zahner-Ritter, E. Kazak",
+    "journal": "Laboratory Phonology 16 (1)",
+    "year": 2025,
+    "doi": "",
+    "award": "",
+    "tags": [
+      "nlp",
+      "active learning"
+    ],
+    "figure": "/img/papers/p07.jpg"
+  },
+  {
+    "title": "Concept-Level Explainability for Auditing & Steering LLM Responses",
+    "authors": "K. Amara, R. Sevastjanova, M. El-Assady",
+    "journal": "arXiv preprint arXiv:2505.07610",
+    "year": 2025,
+    "doi": "https://arxiv.org/abs/2505.07610",
+    "award": "",
+    "tags": [
+      "explainability",
+      "nlp",
+      "bias"
+    ],
+    "figure": "/img/papers/p08.jpg"
+  },
+  {
+    "title": "Finding Needles in Document Haystacks: Augmenting Serendipitous Claim Retrieval Workflows",
+    "authors": "M. Dück, S. Holter, R.S.M. Chan, R. Sevastjanova, M. El-Assady",
+    "journal": "Proc. of the 2025 CHI Conference on Human Factors in Computing Systems",
+    "year": 2025,
+    "doi": "https://dl.acm.org/doi/full/10.1145/3706598.3713715",
+    "award": "",
+    "tags": [
+      "text analysis",
+      "visualization"
+    ],
+    "figure": "/img/papers/p09.jpg"
+  },
+  {
+    "title": "Feature Clock: High-Dimensional Effects in Two-Dimensional Plots",
+    "authors": "O. Ovcharenko, R. Sevastjanova, V. Boeva",
+    "journal": "2024 IEEE Visualization and Visual Analytics (VIS)",
+    "year": 2024,
+    "doi": "https://arxiv.org/abs/2408.01294",
+    "award": "",
+    "tags": [
+      "visualization",
+      "uncertainty"
+    ],
+    "figure": "/img/papers/p10.jpg"
+  },
+  {
+    "title": "Challenges and opportunities in text generation explainability",
+    "authors": "K. Amara, R. Sevastjanova, M. El-Assady",
+    "journal": "World Conference on Explainable Artificial Intelligence",
+    "year": 2024,
+    "doi": "https://arxiv.org/pdf/2405.08468",
+    "award": "",
+    "tags": [
+      "explainability",
+      "nlp",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p11.jpg"
+  },
+  {
+    "title": "Treeducation: A visual education platform for teaching treemap layout algorithms",
+    "authors": "J. Fuchs, B. Jäckl, M. Jüttler, D.A. Keim, R. Sevastjanova",
+    "journal": "IEEE Transactions on Visualization and Computer Graphics",
+    "year": 2024,
+    "doi": "https://ieeexplore.ieee.org/document/10508116",
+    "award": "",
+    "tags": [
+      "visualization",
+      "gamification"
+    ],
+    "figure": "/img/papers/p12.jpg"
+  },
+  {
+    "title": "Syntaxshap: Syntax-aware explainability method for text generation",
+    "authors": "K. Amara, R. Sevastjanova, M. El-Assady",
+    "journal": "Findings of the Association for Computational Linguistics",
+    "year": 2024,
+    "doi": "https://aclanthology.org/2024.findings-acl.270/",
+    "award": "",
+    "tags": [
+      "explainability",
+      "nlp"
+    ],
+    "figure": "/img/papers/p13.jpg"
+  },
+  {
+    "title": "generAItor: Tree-in-the-loop Text Generation for Language Model Explainability and Adaptation",
+    "authors": "T. Spinner, R. Kehlbeck, R. Sevastjanova, T. Stähle, D.A. Keim, O. Deussen, M. El-Assady",
+    "journal": "ACM Transactions on Interactive Intelligent Systems",
+    "year": 2024,
+    "doi": "https://doi.org/10.1145/3652028",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "explainability",
+      "bias"
+    ],
+    "figure": "/img/generaitor.jpg"
+  },
+  {
+    "title": "Exploration of Preference Models using Visual Analytics",
+    "authors": "R. Buchmüller, M.M. Zymla, D.A. Keim, M. Butt, R. Sevastjanova",
+    "journal": "Machine Learning Methods in Visualisation for Big Data (Eurographics)",
+    "year": 2024,
+    "doi": "https://doi.org/10.2312/mlvis.20241127",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p15.jpg"
+  },
+  {
+    "title": "The use of Active Learning systems for stimulus selection and response modelling in perception experiments",
+    "authors": "M. Einfeldt, R. Sevastjanova, K. Zahner-Ritter, E. Kazak, B. Braun",
+    "journal": "Computer Speech & Language",
+    "year": 2024,
+    "doi": "https://www.sciencedirect.com/science/article/pii/S0885230823000566",
+    "award": "",
+    "tags": [
+      "active learning",
+      "nlp"
+    ],
+    "figure": "/img/papers/p16.jpg"
+  },
+  {
+    "title": "Revealing the Unwritten: Visual Investigation of Beam Search Trees to Address Language Model Prompting Challenges",
+    "authors": "T. Spinner, R. Kehlbeck, R. Sevastjanova, T. Stähle, D.A. Keim, O. Deussen, M. El-Assady",
+    "journal": "Proc. of the Association for Computational Linguistics (System Demonstrations)",
+    "year": 2025,
+    "doi": "https://aclanthology.org/2025.acl-demo.29/",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "explainability",
+      "bias"
+    ],
+    "figure": "/img/papers/p17.jpg"
+  },
+  {
+    "title": "MediCoSpace: Visual Decision-Support for Doctor-Patient Consultations Using Medical Concept Spaces from EHRs",
+    "authors": "S. van der Linden, R. Sevastjanova, M. Funk, M. El-Assady",
+    "journal": "ACM Trans. on Management Information Systems",
+    "year": 2023,
+    "doi": "https://doi.org/10.1145/3564275",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p18.jpg"
+  },
+  {
+    "title": "VisInReport: Complementing Visual Discourse Analytics Through Personalized Insight Reports",
+    "authors": "R. Sevastjanova, M. El-Assady, A. Bradley, C. Collins, M. Butt, D. Keim",
+    "journal": "IEEE Trans. on Visualization and Computer Graphics",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/TVCG.2021.3104026",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p19.jpg"
+  },
+  {
+    "title": "Visualisierung der Covid-19-Inzidenzen und Behandlungskapazitäten mit Coronavis",
+    "authors": "W. Jentner, F. Sperrle, D. Seebacher, M. Kraus, R. Sevastjanova, et al.",
+    "journal": "Resilienz und Pandemie: Handlungsempfehlungen anhand von Erfahrungen mit COVID-19",
+    "year": 2022,
+    "doi": "",
+    "award": "",
+    "tags": [
+      "visualization"
+    ],
+    "figure": "/img/papers/p20.jpg"
+  },
+  {
+    "title": "QuestionComb: A Gamification Approach for the Visual Explanation of Linguistic Phenomena through Interactive Labeling",
+    "authors": "R. Sevastjanova, W. Jentner, F. Sperrle, R. Kehlbeck, J. Bernard, M. El-Assady",
+    "journal": "ACM Trans. on Interactive Intelligent Systems",
+    "year": 2021,
+    "doi": "https://doi.org/10.1145/3429448",
+    "award": "",
+    "tags": [
+      "gamification",
+      "visualization",
+      "nlp",
+      "active learning"
+    ],
+    "figure": "/img/question-interfaces.png"
+  },
+  {
+    "title": "Is that Really a Question?: Going beyond Factoid Questions in NLP",
+    "authors": "A.-L. Kalouli, R. Kehlbeck, R. Sevastjanova, O. Deussen, D.A. Keim, M. Butt",
+    "journal": "14th Int. Conf. on Computational Semantics: IWCS 2021",
+    "year": 2021,
+    "doi": "https://aclanthology.org/2021.iwcs-1.13/",
+    "award": "",
+    "tags": [
+      "nlp"
+    ],
+    "figure": "/img/papers/p22.jpg"
+  },
+  {
+    "title": "Reliable Estimates of Interpretable Cue Effects with Active Learning in Psycholinguistic Research",
+    "authors": "M. Einfeldt, R. Sevastjanova, K. Zahner-Ritter, E. Kazak, B. Braun",
+    "journal": "Interspeech 2021",
+    "year": 2021,
+    "doi": "https://www.isca-archive.org/interspeech_2021/einfeldt21_interspeech.pdf",
+    "award": "",
+    "tags": [
+      "active learning",
+      "nlp"
+    ],
+    "figure": "/img/papers/p23.jpg"
+  },
+  {
+    "title": "CommAID: Visual Analytics for Communication Analysis through Interactive Dynamics Modeling",
+    "authors": "M.T. Fischer, D. Seebacher, R. Sevastjanova, D.A. Keim, M. El-Assady",
+    "journal": "Computer Graphics Forum",
+    "year": 2021,
+    "doi": "https://arxiv.org/abs/2106.06334",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p24.jpg"
+  },
+  {
+    "title": "NEAT-Novel Emergency Analysis Tool",
+    "authors": "W. Jentner, J. Buchmüller, F. Sperrle, R. Sevastjanova, T. Spinner, U. Schlegel, D. Streeb, H. Schäfer",
+    "journal": "2019 IEEE Conf. on Visual Analytics Science and Technology (VAST)",
+    "year": 2019,
+    "doi": "https://ieeexplore.ieee.org/document/8986900",
+    "award": "",
+    "tags": [
+      "visualization"
+    ],
+    "figure": "/img/papers/p25.jpg"
+  },
+  {
+    "title": "ParHistVis: Visualization of Parallel Multilingual Historical Data",
+    "authors": "A.-L. Kalouli, R. Kehlbeck, R. Sevastjanova, K. Kaiser, G.A. Kaiser, M. Butt",
+    "journal": "Proc. of the 1st Int. Workshop on Computational Approaches to Historical Language Change",
+    "year": 2019,
+    "doi": "https://aclanthology.org/W19-4714/",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p26.jpg"
+  },
+  {
+    "title": "VIANA: Visual Interactive Annotation of Argumentation",
+    "authors": "F. Sperrle, R. Sevastjanova, R. Kehlbeck, M. El-Assady",
+    "journal": "2019 IEEE Conf. on Visual Analytics Science and Technology (VAST)",
+    "year": 2019,
+    "doi": "https://arxiv.org/abs/1907.12413",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p27.jpg"
+  },
+  {
+    "title": "Visual Analytics of Conversational Dynamics",
+    "authors": "D. Seebacher, M.T. Fischer, R. Sevastjanova, D.A. Keim, M. El-Assady",
+    "journal": "EuroVis Workshop on Visual Analytics (EuroVA)",
+    "year": 2019,
+    "doi": "https://arxiv.org/pdf/2105.04897",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p28.jpg"
+  },
+  {
+    "title": "Minions, Sheep, and Fruits: Metaphorical Narratives to Explain Artificial Intelligence and Build Trust",
+    "authors": "W. Jentner, R. Sevastjanova, F. Stoffel, D.A. Keim, J. Bernard, M. El-Assady",
+    "journal": "Workshop on Visualization for AI Explainability at IEEE",
+    "year": 2018,
+    "doi": "https://kops.uni-konstanz.de/server/api/core/bitstreams/d56d406e-49af-4aba-ad1d-937ed08af89d/content",
+    "award": "",
+    "tags": [
+      "explainability",
+      "visualization"
+    ],
+    "figure": "/img/papers/p29.jpg"
+  },
+  {
+    "title": "Mixed-initiative Active Learning for Generating Linguistic Insights in Question Classification",
+    "authors": "R. Sevastjanova, M. El-Assady, A. Hautli-Janisz, A.-L. Kalouli, R. Kehlbeck, O. Deussen, D.A. Keim, M. Butt",
+    "journal": "Workshop on Data Systems for Interactive Analysis (DSIA) at IEEE VIS",
+    "year": 2018,
+    "doi": "https://cdn.ivia.ch/publications/pdf/2018sevastjanovamixed.pdf",
+    "award": "",
+    "tags": [
+      "active learning",
+      "nlp"
+    ],
+    "figure": "/img/papers/p30.jpg"
+  },
+  {
+    "title": "The Performance of International Organizations: A New Measure and Dataset Based on Computational Text Analysis of Evaluation Reports",
+    "authors": "S. Eckhard, V. Jankauskas, E. Leuschner, I. Burton, T. Kerl, R. Sevastjanova",
+    "journal": "The Review of International Organizations",
+    "year": 2023,
+    "doi": "https://link.springer.com/article/10.1007/s11558-023-09489-1",
+    "award": "",
+    "tags": [
+      "text analysis"
+    ],
+    "figure": "/img/papers/p31.jpg"
+  },
+  {
+    "title": "Going beyond Visualization: Verbalization as Complementary Medium to Explain Machine Learning Models",
+    "authors": "R. Sevastjanova, F. Beck, B. Ell, C. Turkay, R. Henkin, M. Butt, D.A. Keim, M. El-Assady",
+    "journal": "Workshop on Visualization for AI Explainability at IEEE VIS",
+    "year": 2018,
+    "doi": "https://cdn.ivia.ch/publications/pdf/2018sevastjanovagoing.pdf",
+    "award": "",
+    "tags": [
+      "explainability",
+      "visualization"
+    ],
+    "figure": "/img/papers/p32.jpg"
+  },
+  {
+    "title": "LTMA: Layered Topic Matching for the Comparative Exploration, Evaluation, and Refinement of Topic Modeling Results",
+    "authors": "M. El-Assady, F. Sperrle, R. Sevastjanova, M. Sedlmair, D. Keim",
+    "journal": "2018 Int. Symposium on Big Data Visual and Immersive Analytics (BDVA)",
+    "year": 2018,
+    "doi": "https://ieeexplore.ieee.org/document/8534018",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p33.jpg"
+  },
+  {
+    "title": "ThreadReconstructor: Modeling Reply-Chains to Untangle Conversational Text through Visual Analytics",
+    "authors": "M. El-Assady, R. Sevastjanova, D. Keim, C. Collins",
+    "journal": "Computer Graphics Forum",
+    "year": 2018,
+    "doi": "https://onlinelibrary.wiley.com/doi/10.1111/cgf.13425",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p34.jpg"
+  },
+  {
+    "title": "Progressive Learning of Topic Modeling Parameters: A Visual Analytics Framework",
+    "authors": "M. El-Assady, R. Sevastjanova, F. Sperrle, D. Keim, C. Collins",
+    "journal": "IEEE Trans. on Visualization and Computer Graphics",
+    "year": 2017,
+    "doi": "https://ieeexplore.ieee.org/document/8019825",
+    "award": "",
+    "tags": [
+      "visualization",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p35.jpg"
+  },
+  {
+    "title": "NEREx: Named-Entity Relationship Exploration in Multi-Party Conversations",
+    "authors": "M. El-Assady, R. Sevastjanova, B. Gipp, D. Keim, C. Collins",
+    "journal": "Computer Graphics Forum",
+    "year": 2017,
+    "doi": "https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13181",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "text analysis"
+    ],
+    "figure": "/img/papers/p36.jpg"
+  },
+  {
+    "title": "Visual Comparison of Text Sequences Generated by Large Language Models",
+    "authors": "R. Sevastjanova, S. Vogelbacher, A. Spitz, D. Keim, M. El-Assady",
+    "journal": "2023 IEEE Visualization in Data Science (VDS)",
+    "year": 2023,
+    "doi": "https://ieeexplore.ieee.org/document/10357717",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "bias"
+    ],
+    "figure": "/img/insights-text.png"
+  },
+  {
+    "title": "Explaining Contextualization in Language Models using Visual Analytics",
+    "authors": "R. Sevastjanova, A.-L. Kalouli, C. Beck, H. Hauptmann, M. El-Assady",
+    "journal": "Proc. of the Association for Computational Linguistics",
+    "year": 2021,
+    "doi": "https://aclanthology.org/2021.acl-long.39/",
+    "award": "",
+    "tags": [
+      "explainability",
+      "visualization",
+      "nlp"
+    ],
+    "figure": "/img/interlinked-projections.png"
+  },
+  {
+    "title": "LMFingerprints: Visual Explanations of Language Model Embedding Spaces through Layerwise Contextualization Scores",
+    "authors": "R. Sevastjanova, A.-L. Kalouli, C. Beck, H. Hauptmann, M. El-Assady",
+    "journal": "Computer Graphics Forum",
+    "year": 2022,
+    "doi": "https://doi.org/10.1111/cgf.14541",
+    "award": "",
+    "tags": [
+      "explainability",
+      "visualization",
+      "nlp"
+    ],
+    "figure": "/img/lmfingerprints.png"
+  },
+  {
+    "title": "Beware the Rationalization Trap! When Language Model Explainability Diverges from our Mental Models of Language",
+    "authors": "R. Sevastjanova, M. El-Assady",
+    "journal": "Communication in Human-AI Interaction Workshop at IJCAI-ECAI'22",
+    "year": 2022,
+    "doi": "https://arxiv.org/pdf/2207.06897",
+    "award": "",
+    "tags": [
+      "explainability",
+      "nlp",
+      "bias"
+    ],
+    "figure": "/img/papers/p40.jpg"
+  },
+  {
+    "title": "Shall we play? – Extending the Visual Analytics Design Space through Gameful Design Concepts",
+    "authors": "R. Sevastjanova, H. Schäfer, J. Bernard, D. Keim, M. El-Assady",
+    "journal": "MLUI 2019: Machine Learning from User Interactions for Visualization and Analytics, IEEE VIS Workshop",
+    "year": 2019,
+    "doi": "https://ieeexplore.ieee.org/document/10075563",
+    "award": "",
+    "tags": [
+      "gamification",
+      "visualization"
+    ],
+    "figure": "/img/papers/p41.jpg"
+  },
+  {
+    "title": "WEC-Explainer: A Descriptive Framework for Exploring Word Embedding Contextualization",
+    "authors": "R. Sevastjanova, M. El-Assady",
+    "journal": "Exploring Research Opportunities for Natural Language, Text, and Data Visualization (NLVIZ) Workshop at IEEE VIS",
+    "year": 2023,
+    "doi": "https://cdn.ivia.ch/publications/pdf/2023sevastjanovawecexplainer.pdf",
+    "award": "",
+    "tags": [
+      "explainability",
+      "visualization",
+      "nlp"
+    ],
+    "figure": "/img/wec-explainer.png"
+  },
+  {
+    "title": "Personalized Language Model Selection Through Gamified Elicitation of Contrastive Concept Preferences",
+    "authors": "R. Sevastjanova, H. Hauptmann, S. Deterding, M. El-Assady",
+    "journal": "IEEE Trans. on Visualization and Computer Graphics",
+    "year": 2024,
+    "doi": "https://dl.acm.org/doi/10.1109/TVCG.2023.3296905",
+    "award": "",
+    "tags": [
+      "gamification",
+      "nlp",
+      "visualization"
+    ],
+    "figure": "/img/papers/p43.jpg"
+  },
+  {
+    "title": "Visual Comparison of Language Model Adaptation",
+    "authors": "R. Sevastjanova, E. Cakmak, S. Ravfogel, R. Cotterell, M. El-Assady",
+    "journal": "IEEE Trans. on Visualization and Computer Graphics",
+    "year": 2022,
+    "doi": "https://arxiv.org/abs/2208.08176",
+    "award": "",
+    "tags": [
+      "visualization",
+      "nlp",
+      "bias",
+      "explainability"
+    ],
+    "figure": "/img/adapters.png"
+  }
+]
