@@ -86,6 +86,7 @@ const directions = [
           {
             name: "PleaSQLarify",
             sentence: "Clarifying user intent through pragmatic repair.",
+            award: "best paper award",
             year: 2026,
             venue: "CHI",
             link: "https://arxiv.org/abs/2603.01795",
@@ -145,11 +146,23 @@ function projectCard(project) {
   category.className = "project-meta";
   category.textContent = project.category;
 
+  const venueRow = document.createElement("div");
+  venueRow.className = "project-venue";
+
   const venue = document.createElement("p");
   venue.className = "project-meta";
   venue.textContent = `${project.year} · ${project.venue}`;
+  venueRow.append(venue);
 
-  copy.append(category, title, sentence, venue);
+  if (project.award) {
+    const award = document.createElement("p");
+    award.className = "project-award";
+    award.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.8 13.6 7.2 21l4.8-2.4L16.8 21l-1.6-7.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
+    award.append(document.createTextNode(project.award));
+    venueRow.append(award);
+  }
+
+  copy.append(category, title, sentence, venueRow);
   if (project.demo) {
     const demo = document.createElement("a");
     demo.className = "card-demo";
