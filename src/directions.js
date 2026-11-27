@@ -7,14 +7,17 @@ const directions = [
         projects: [
       {
         name: "Adapter comparison",
+        sentence: "Learned representation geometry.",
         year: 2023,
         venue: "IEEE TVCG",
         link: "https://arxiv.org/abs/2208.08176",
         demo: "https://adapter-comparison.ivia.ch",
         image: "/img/adapters-teaser.jpg",
+        focus: "center bottom",
       },
       {
         name: "LMFingerprints",
+        sentence: "Learned representation geometry.",
         year: 2022,
         venue: "Computer Graphics Forum",
         link: "https://doi.org/10.1111/cgf.14541",
@@ -28,6 +31,7 @@ const directions = [
         projects: [
       {
         name: "Explainable Mapper",
+        sentence: "Learned representation topology.",
         year: 2025,
         venue: "arXiv",
         link: "https://arxiv.org/abs/2507.18607",
@@ -35,6 +39,7 @@ const directions = [
       },
       {
         name: "TopoAlign",
+        sentence: "Learned representation topology.",
         year: 2026,
         venue: "arXiv",
         link: "https://arxiv.org/abs/2605.25541",
@@ -52,6 +57,7 @@ const directions = [
         projects: [
       {
         name: "TreeTracer",
+        sentence: "Capturing model biases.",
         year: 2026,
         venue: "arXiv",
         link: "https://arxiv.org/abs/2606.19344",
@@ -60,6 +66,7 @@ const directions = [
       },
       {
         name: "Prompt comparison",
+        sentence: "Capturing model biases.",
         year: 2023,
         venue: "IEEE VDS",
         link: "https://ieeexplore.ieee.org/document/10357717",
@@ -78,6 +85,7 @@ const directions = [
         projects: [
           {
             name: "PleaSQLarify",
+            sentence: "Clarifying user intent.",
             year: 2026,
             venue: "CHI",
             link: "https://arxiv.org/abs/2603.01795",
@@ -85,6 +93,7 @@ const directions = [
           },
           {
             name: "Let Me Clarify",
+            sentence: "Clarifying user intent.",
             year: 2026,
             venue: "arXiv",
             link: "https://arxiv.org/abs/2610.20227",
@@ -97,8 +106,11 @@ const directions = [
 ];
 
 function projectCard(project) {
-  const card = document.createElement("article");
-  card.className = "card";
+  const row = document.createElement("article");
+  row.className = "project-row";
+
+  const split = document.createElement("div");
+  split.className = "project-split";
 
   if (project.image) {
     const shot = document.createElement("a");
@@ -109,16 +121,13 @@ function projectCard(project) {
     const image = document.createElement("img");
     image.src = project.image;
     image.alt = `Screenshot from ${project.name}`;
+    if (project.focus) image.style.objectPosition = project.focus;
     shot.append(image);
-    card.append(shot);
+    split.append(shot);
   }
 
-  const body = document.createElement("div");
-  body.className = "card-body";
-
-  const category = document.createElement("p");
-  category.className = "card-category";
-  category.textContent = project.category;
+  const copy = document.createElement("div");
+  copy.className = "project-copy";
 
   const title = document.createElement("h3");
   const paper = document.createElement("a");
@@ -128,12 +137,19 @@ function projectCard(project) {
   paper.textContent = project.name;
   title.append(paper);
 
-  const meta = document.createElement("p");
-  meta.className = "kicker";
-  meta.textContent = `${project.year} · ${project.venue}`;
+  const sentence = document.createElement("p");
+  sentence.className = "card-sentence";
+  sentence.textContent = project.sentence;
 
-  body.append(category, title, meta);
-  card.append(body);
+  const category = document.createElement("p");
+  category.className = "project-meta";
+  category.textContent = project.category;
+
+  const venue = document.createElement("p");
+  venue.className = "project-meta";
+  venue.textContent = `${project.year} · ${project.venue}`;
+
+  copy.append(category, title, sentence, venue);
   if (project.demo) {
     const demo = document.createElement("a");
     demo.className = "card-demo";
@@ -141,10 +157,12 @@ function projectCard(project) {
     demo.target = "_blank";
     demo.rel = "noopener";
     demo.textContent = "Demo";
-    card.append(demo);
+    copy.append(demo);
   }
 
-  return card;
+  split.append(copy);
+  row.append(split);
+  return row;
 }
 
 function cardsFor(projects) {
