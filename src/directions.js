@@ -17,7 +17,7 @@ const directions = [
       },
       {
         name: "LMFingerprints",
-        sentence: "Learned representation geometry.",
+        sentence: "Learned representation scoring.",
         year: 2022,
         venue: "Computer Graphics Forum",
         link: "https://doi.org/10.1111/cgf.14541",
@@ -31,7 +31,7 @@ const directions = [
         projects: [
       {
         name: "Explainable Mapper",
-        sentence: "Learned representation topology.",
+        sentence: "AI agents for explaining learned representation topology.",
         year: 2025,
         venue: "arXiv",
         link: "https://arxiv.org/abs/2507.18607",
@@ -39,7 +39,7 @@ const directions = [
       },
       {
         name: "TopoAlign",
-        sentence: "Learned representation topology.",
+        sentence: "Visual alignment between two representation topologies.",
         year: 2026,
         venue: "arXiv",
         link: "https://arxiv.org/abs/2605.25541",
@@ -57,7 +57,7 @@ const directions = [
         projects: [
       {
         name: "TreeTracer",
-        sentence: "Capturing model biases.",
+        sentence: "Model biases through aggregated comparison.",
         year: 2026,
         venue: "arXiv",
         link: "https://arxiv.org/abs/2606.19344",
@@ -66,7 +66,7 @@ const directions = [
       },
       {
         name: "Prompt comparison",
-        sentence: "Capturing model biases.",
+        sentence: "Model biases through representation projections.",
         year: 2023,
         venue: "IEEE VDS",
         link: "https://ieeexplore.ieee.org/document/10357717",
@@ -85,7 +85,7 @@ const directions = [
         projects: [
           {
             name: "PleaSQLarify",
-            sentence: "Clarifying user intent.",
+            sentence: "Clarifying user intent through pragmatic repair.",
             year: 2026,
             venue: "CHI",
             link: "https://arxiv.org/abs/2603.01795",
@@ -93,7 +93,7 @@ const directions = [
           },
           {
             name: "Let Me Clarify",
-            sentence: "Clarifying user intent.",
+            sentence: "Clarifying soft language through targeted questions.",
             year: 2026,
             venue: "arXiv",
             link: "https://arxiv.org/abs/2610.20227",
