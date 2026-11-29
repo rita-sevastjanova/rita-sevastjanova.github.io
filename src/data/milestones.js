@@ -7,7 +7,7 @@ export const milestones = [
     coordinates: [24.1052, 56.9496],
     years: "2008–2011",
     title: "University of Latvia",
-    detail: [{ text: "Bachelor of Arts in Sinology." }],
+    detail: [{ text: "B.A. in Sinology" }],
     projects: [],
     papers: [],
   },

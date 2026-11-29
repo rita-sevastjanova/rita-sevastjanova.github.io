@@ -1,19 +1,13 @@
-import { geoMercator, geoPath } from "d3";
-import { feature } from "topojson-client";
 import { milestones } from "./data/milestones.js";
 import { featuredProjects } from "./directions.js";
 
 export function mountResumeMap(root) {
   const list = root.querySelector(".stops");
-
-  fetch("/data/countries-50m.json")
-    .then((response) => response.json())
-    .then((world) => drawMap(root, list, world));
+  drawMap(root, list);
 }
 
-function drawMap(root, list, world) {
-  const countries = feature(world, world.objects.countries).features.filter((d) => d.id);
-  const degree = (text) => text.replace(/^(B\.Sc\.|M\.Sc\.|Ph\.D\. and research associate|Ph\.D\.|Postdoctoral researcher|PostDoc)/, '<span class="stop-degree">$1</span>');
+function drawMap(root, list) {
+  const degree = (text) => text.replace(/^(B\.A\.|B\.Sc\.|M\.Sc\.|Ph\.D\. and research associate|Ph\.D\.|Postdoctoral researcher|PostDoc)/, '<span class="stop-degree">$1</span>');
 
   const ns = "http://www.w3.org/2000/svg";
   const svgEl = (name, attrs) => {
@@ -51,8 +45,8 @@ function drawMap(root, list, world) {
             <div class="stop-copy">
               <div class="stop-main">
                 <span class="stop-years">${stop.years}</span>
-                <span class="stop-place">${stop.city}, <span class="stop-country">${stop.country}</span><svg class="stop-contour" data-country="${stop.countryId}" role="img" aria-label="${stop.country}, marking ${stop.city}"></svg></span>
                 <span class="stop-title">${stop.title}</span>
+                <span class="stop-place">${stop.city}, <span class="stop-country">${stop.country}</span></span>
               </div>
               ${lines ? `<div class="stop-detail">${lines}</div>` : ""}
               ${roleText}
@@ -70,7 +64,7 @@ function drawMap(root, list, world) {
 
   const researchGroups = {
     representations: "Methods for exploring language model learned representations.",
-    biases: "Methods for exploring language model biases.",
+    biases: "Methods for detecting language model biases.",
     intent: "Methods for clarifying user intent.",
   };
   const researchGroupOf = {
@@ -128,7 +122,6 @@ function drawMap(root, list, world) {
   }
 
   paintProjects();
-  drawContours(countries);
   requestAnimationFrame(() => drawWires());
   document.fonts?.ready.then(() => drawWires());
   const redrawWires = new ResizeObserver(() => drawWires());
@@ -156,18 +149,35 @@ function drawMap(root, list, world) {
     const items = [...board.querySelectorAll(".project-col li")];
     for (const item of items) item.style.marginTop = "";
     if (window.matchMedia("(max-width: 800px)").matches) return;
-    for (const id of ["bsc", "msc", "phd", "postdoc"]) {
+    const groups = ["bsc", "msc", "phd", "postdoc"].flatMap((id) => {
       const phaseEl = board.querySelector(`.stop-line[data-phase="${id}"], .stop-role:has([data-phase="${id}"])`);
-      const item = board.querySelector(`.project-col li[data-phase="${id}"]`);
-      if (!phaseEl || !item) continue;
+      const rows = [...board.querySelectorAll(`.project-col li[data-phase="${id}"]`)];
+      const item = rows[0];
+      if (!phaseEl || !item) return [];
       const current = item.getBoundingClientRect().top;
-      const previous = item.previousElementSibling?.getBoundingClientRect().bottom;
-      const target = Math.max(phaseEl.getBoundingClientRect().top - 80, previous ? previous + 8 : -Infinity);
-      const shift = target - current;
+      const last = rows[rows.length - 1].getBoundingClientRect().bottom;
+      const phase = phaseEl.getBoundingClientRect();
+      const group = last - current;
+      const beside = phase.top + phase.height / 2 - group / 2;
+      const flush = phase.bottom - group;
+      return [{ item, current, group, single: rows.length === 1, preferred: rows.length > 1 ? flush : beside }];
+    });
+    for (let i = groups.length - 1; i >= 0; i--) {
+      const next = groups[i + 1];
+      const cap = next && groups[i].single ? next.top - 8 - groups[i].group : Infinity;
+      groups[i].top = Math.min(groups[i].preferred, cap);
+    }
+    let floor = -Infinity;
+    let pushed = 0;
+    for (const g of groups) {
+      g.top = Math.max(g.top, floor);
+      floor = g.top + g.group + 8;
+      const shift = g.top - (g.current + pushed);
       if (Math.abs(shift) > 1) {
-        const margin = parseFloat(getComputedStyle(item).marginTop) || 0;
-        item.style.marginTop = `${margin + shift}px`;
+        const margin = parseFloat(getComputedStyle(g.item).marginTop) || 0;
+        g.item.style.marginTop = `${margin + shift}px`;
       }
+      pushed += shift;
     }
   }
 
@@ -381,41 +391,5 @@ function drawMap(root, list, world) {
     const range = document.createRange();
     range.selectNodeContents(element);
     return [...range.getClientRects()].filter((rect) => rect.width > 0 && rect.height > 0);
-  }
-
-  function drawContours(countries) {
-    const projection = geoMercator().fitExtent(
-      [[0, 0], [480, 640]],
-      { type: "MultiPoint", coordinates: [[5.4, 45.6], [28.5, 60.8]] },
-    );
-    const outline = geoPath(projection);
-    const pad = 18;
-    const shapes = milestones.map((stop) => {
-      const country = countries.find((feature) => feature.id === stop.countryId);
-      const bounds = country ? outline.bounds(country) : null;
-      return { stop, country, bounds };
-    }).filter((shape) => shape.bounds);
-    const germany = shapes.find((shape) => shape.stop.id === "konstanz");
-    const germanyWidth = germany.bounds[1][0] - germany.bounds[0][0];
-    const factor = 52 / germanyWidth;
-
-    for (const { stop, country, bounds } of shapes) {
-      const svg = list.querySelector(`.stop-contour[data-country="${stop.countryId}"]`);
-      if (!svg) continue;
-      const x0 = bounds[0][0] - pad;
-      const y0 = bounds[0][1] - pad;
-      const vbW = bounds[1][0] - bounds[0][0] + pad * 2;
-      const vbH = bounds[1][1] - bounds[0][1] + pad * 2;
-      const [x, y] = projection(stop.coordinates);
-      const scale = stop.id === "zurich" ? 1.28 : 1;
-      svg.setAttribute("viewBox", `${x0} ${y0} ${vbW} ${vbH}`);
-      svg.style.width = `${(vbW * factor * scale).toFixed(1)}px`;
-      svg.style.height = `${(vbH * factor * scale).toFixed(1)}px`;
-      svg.style.setProperty("--contour-stroke", (1.2 / factor).toFixed(2));
-      svg.append(
-        svgEl("path", { class: "contour-land", d: outline(country) || "" }),
-        svgEl("circle", { class: "contour-dot", cx: x.toFixed(1), cy: y.toFixed(1), r: (3.6 / factor).toFixed(2) }),
-      );
-    }
   }
 }
