@@ -105,21 +105,27 @@
       </section>
 
       <section id="papers" class="view" hidden>
-        <header class="page-head">
-          <p class="kicker">Publications</p>
-          <h1>Papers</h1>
-        </header>
         <div id="paper-filters" class="filters"></div>
         <div id="paper-list" class="paper-list"></div>
       </section>
 
       <section id="resume" class="view" hidden>
-        <header class="page-head">
-          <p class="kicker">Curriculum vitae</p>
-          <h1>Resume</h1>
-          <a class="button" href="/img/Rita_Sevastjanova_CV-2026.pdf" target="_blank" rel="noopener">Open PDF</a>
-        </header>
-        <iframe class="resume-frame" src="/img/Rita_Sevastjanova_CV-2026.pdf" title="Resume"></iframe>
+        <div class="journey" id="resume-map">
+          <div class="journey-copy">
+            <div class="journey-head">
+              <p class="map-hint">Funded Projects</p>
+              <p class="map-hint">Academic Path</p>
+              <p class="map-hint">Featured Research</p>
+            </div>
+            <div class="stops-board">
+              <div class="project-col"></div>
+              <ol class="stops"></ol>
+              <div class="research-col"></div>
+              <svg class="phase-wires" aria-hidden="true"></svg>
+              <a class="button resume-pdf" href="/img/Rita_Sevastjanova_CV-2026.pdf" target="_blank" rel="noopener">Open PDF</a>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 

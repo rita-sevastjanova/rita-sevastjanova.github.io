@@ -53,7 +53,7 @@ publications:
   - title: "Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based Explanation and Verification Agents"
     authors: "X. Yan, R. Sevastjanova, S. van der Ben, M. El-Assady, B. Wang"
     journal: "arXiv preprint arXiv:2507.18607"
-    year: 2025
+    year: 2026
     doi: "https://arxiv.org/abs/2507.18607"
     type: "preprint"
     tags: ["explainability", "visualization", "nlp", "ai agents"]

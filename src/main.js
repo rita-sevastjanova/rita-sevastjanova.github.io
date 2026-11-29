@@ -1,6 +1,7 @@
 import { mountDirections } from "./directions.js";
 import { mountEvents } from "./events.js";
 import { mountPapers } from "./papers.js";
+import { mountResumeMap } from "./resume-map.js";
 
 const year = document.querySelector("#year");
 year.textContent = String(new Date().getFullYear());
@@ -68,6 +69,7 @@ if (stream && figure && !figure.hidden) {
 mountDirections(document.querySelector("#direction-list"));
 mountEvents(document.querySelector("#event-cards"));
 mountPapers();
+mountResumeMap(document.querySelector("#resume-map"));
 
 const initial = location.hash.replace("#", "");
 showView(initial === "papers" || initial === "resume" ? initial : "home");

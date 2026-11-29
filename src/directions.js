@@ -32,8 +32,8 @@ const directions = [
       {
         name: "Explainable Mapper",
         sentence: "AI agents for explaining learned representation topology.",
-        year: 2025,
-        venue: "arXiv",
+        year: 2026,
+        venue: "IEEE TVCG",
         link: "https://arxiv.org/abs/2507.18607",
         image: "/img/explainable-mapper.jpg",
       },
@@ -59,7 +59,7 @@ const directions = [
         name: "TreeTracer",
         sentence: "Model biases through aggregated comparison.",
         year: 2026,
-        venue: "arXiv",
+        venue: "IEEE TVCG",
         link: "https://arxiv.org/abs/2606.19344",
         demo: "https://treetracer.ivia.ch",
         image: "/img/treetracer-teaser.jpg",
@@ -105,6 +105,10 @@ const directions = [
     ],
   },
 ];
+
+export const featuredProjects = directions.flatMap((direction) =>
+  (direction.groups || []).flatMap((group) => group.projects)
+);
 
 function projectCard(project) {
   const row = document.createElement("article");
