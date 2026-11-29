@@ -898,7 +898,7 @@ h1 {
 .stops-board {
   display: grid;
   grid-template-columns: minmax(16rem, 24rem) 20.5rem minmax(18rem, 30rem);
-  justify-content: center;
+  justify-content: safe center;
   column-gap: 2.2rem;
 }
 
@@ -1365,8 +1365,13 @@ body:has(#resume:not([hidden])) footer {
   .stops,
   .project-col,
   .research-col {
+    align-self: stretch;
+    width: 100%;
     padding-top: 0.2rem;
   }
+
+  .research-projects,
+  .project-col .stop-projects { width: 100%; }
 
   #resume .resume-pdf {
     order: 4;
@@ -1382,6 +1387,15 @@ body:has(#resume:not([hidden])) footer {
   }
 
   .phase-wires { display: none; }
+}
+
+@media (min-width: 801px) and (max-width: 1100px) {
+  html { font-size: clamp(12px, calc(100vw / 64), 15px); }
+
+  #resume {
+    width: auto;
+    margin-left: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
