@@ -1355,6 +1355,13 @@ body:has(#resume:not([hidden])) footer {
   .journey-head .map-hint:nth-child(3),
   .research-col { order: 3; }
 
+  .journey-head .map-hint:nth-child(1),
+  .journey-head .map-hint:nth-child(3) {
+    margin-top: 1.85rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid #d5d5d5;
+  }
+
   .stops,
   .project-col,
   .research-col {
@@ -1369,8 +1376,9 @@ body:has(#resume:not([hidden])) footer {
   .stop-award,
   .stop-award span { white-space: normal; }
 
-  .stop-projects {
-    margin: 0 0 0.95rem 0.85rem;
+  .stop-projects,
+  .project-col .stop-projects + .stop-projects {
+    margin: 0;
   }
 
   .phase-wires { display: none; }
