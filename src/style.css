@@ -667,7 +667,7 @@ h1 {
   align-self: start;
   position: relative;
   z-index: 2;
-  margin: 0.2rem 0 0;
+  margin: -0.35rem 0 0;
 }
 
 .filters {
@@ -1139,7 +1139,17 @@ a.stop-project-name:hover { text-decoration: underline; }
   padding: 0.15rem 0 0.35rem;
 }
 
-.project-col .stop-projects + .stop-projects { margin-top: 1.15rem; }
+.project-col .stop-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+}
+
+.project-col .stop-projects + .stop-projects { margin-top: 0.45rem; }
+
+.project-col .stop-projects li[data-phase] { margin: 0; }
 
 .research-split { margin-top: 1.15rem; }
 

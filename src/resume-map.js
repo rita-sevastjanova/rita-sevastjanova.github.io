@@ -16,8 +16,10 @@ function drawMap(root, list) {
     return node;
   };
 
-  list.innerHTML = milestones.map((stop) => {
-    const lines = (Array.isArray(stop.detail) ? stop.detail : stop.detail ? [stop.detail] : [])
+  const path = [...milestones].reverse();
+
+  list.innerHTML = path.map((stop) => {
+    const lines = (Array.isArray(stop.detail) ? [...stop.detail].reverse() : stop.detail ? [stop.detail] : [])
       .map((line) => {
         const text = typeof line === "string" ? line : line.text;
         const phase = typeof line === "string" ? "" : line.phase || "";
@@ -48,8 +50,8 @@ function drawMap(root, list) {
                 <span class="stop-title">${stop.title}</span>
                 <span class="stop-place">${stop.city}, <span class="stop-country">${stop.country}</span></span>
               </div>
-              ${lines ? `<div class="stop-detail">${lines}</div>` : ""}
               ${roleText}
+              ${lines ? `<div class="stop-detail">${lines}</div>` : ""}
             </div>
           </div>
         </div>
@@ -57,7 +59,7 @@ function drawMap(root, list) {
     `;
   }).join("");
 
-  root.querySelector(".project-col").innerHTML = milestones
+  root.querySelector(".project-col").innerHTML = path
     .filter((stop) => stop.projects.length || stop.papers.length)
     .map((stop) => `<ul class="stop-projects" data-id="${stop.id}"></ul>`)
     .join("");
@@ -83,7 +85,7 @@ function drawMap(root, list) {
       phase: project.year <= 2023 ? "phd" : "postdoc",
       group: researchGroupOf[project.name] || "",
     }))
-    .sort((a, b) => (a.group === b.group ? a.year - b.year : ["representations", "biases", "intent"].indexOf(a.group) - ["representations", "biases", "intent"].indexOf(b.group)));
+    .sort((a, b) => (a.group === b.group ? b.year - a.year : ["representations", "biases", "intent"].indexOf(a.group) - ["representations", "biases", "intent"].indexOf(b.group)));
   root.querySelector(".research-col").innerHTML = `
     <ul class="stop-projects research-projects">
       ${research.map((project, index) => {
@@ -129,10 +131,10 @@ function drawMap(root, list) {
   redrawWires.observe(root.querySelector(".project-col"));
 
   function paintProjects() {
-    for (const stop of milestones) {
+    for (const stop of path) {
       const ul = root.querySelector(`.stop-projects[data-id="${stop.id}"]`);
       if (!ul) continue;
-      const items = stop.projects;
+      const items = [...stop.projects].reverse();
       ul.setAttribute("aria-label", `Projects in ${stop.city}`);
       ul.innerHTML = `
         ${items.map((item) => {
@@ -147,37 +149,19 @@ function drawMap(root, list) {
   function alignProjects() {
     const board = root.querySelector(".stops-board");
     const items = [...board.querySelectorAll(".project-col li")];
-    for (const item of items) item.style.marginTop = "";
-    if (window.matchMedia("(max-width: 800px)").matches) return;
-    const groups = ["bsc", "msc", "phd", "postdoc"].flatMap((id) => {
-      const phaseEl = board.querySelector(`.stop-line[data-phase="${id}"], .stop-role:has([data-phase="${id}"])`);
-      const rows = [...board.querySelectorAll(`.project-col li[data-phase="${id}"]`)];
-      const item = rows[0];
-      if (!phaseEl || !item) return [];
-      const current = item.getBoundingClientRect().top;
-      const last = rows[rows.length - 1].getBoundingClientRect().bottom;
-      const phase = phaseEl.getBoundingClientRect();
-      const group = last - current;
-      const beside = phase.top + phase.height / 2 - group / 2;
-      const flush = phase.bottom - group;
-      return [{ item, current, group, single: rows.length === 1, preferred: rows.length > 1 ? flush : beside }];
-    });
-    for (let i = groups.length - 1; i >= 0; i--) {
-      const next = groups[i + 1];
-      const cap = next && groups[i].single ? next.top - 8 - groups[i].group : Infinity;
-      groups[i].top = Math.min(groups[i].preferred, cap);
+    for (const item of items) {
+      item.style.marginTop = "";
+      item.style.marginBottom = "";
     }
-    let floor = -Infinity;
-    let pushed = 0;
-    for (const g of groups) {
-      g.top = Math.max(g.top, floor);
-      floor = g.top + g.group + 8;
-      const shift = g.top - (g.current + pushed);
-      if (Math.abs(shift) > 1) {
-        const margin = parseFloat(getComputedStyle(g.item).marginTop) || 0;
-        g.item.style.marginTop = `${margin + shift}px`;
-      }
-      pushed += shift;
+    if (window.matchMedia("(max-width: 800px)").matches || !items.length) return;
+    const phase = board.querySelector(".stop-role:has([data-phase='postdoc'])");
+    const item = items[0];
+    if (!phase) return;
+    const target = phase.getBoundingClientRect().top - 30;
+    const shift = target - item.getBoundingClientRect().top;
+    if (Math.abs(shift) > 1) {
+      const margin = parseFloat(getComputedStyle(item).marginTop) || 0;
+      item.style.marginTop = `${margin + shift}px`;
     }
   }
 
