@@ -74,7 +74,8 @@ function renderList() {
       if (paper.award) {
         const award = document.createElement("p");
         award.className = "award";
-        award.textContent = paper.award;
+        award.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.8 13.6 7.2 21l4.8-2.4L16.8 21l-1.6-7.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
+        award.append(document.createTextNode(paper.award));
         copy.append(award);
       }
 

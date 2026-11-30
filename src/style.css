@@ -746,9 +746,32 @@ h1 {
 
 .paper p { margin: 0.15rem 0; }
 
+.paper .authors {
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.paper .venue {
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
 .award {
-  color: var(--ink);
-  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  margin: 0.28rem 0 0;
+  color: #c6a035;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.award svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: none;
 }
 
 .journey {

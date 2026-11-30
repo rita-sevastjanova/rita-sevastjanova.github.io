@@ -1,5 +1,19 @@
 [
   {
+    "title": "TopoAlign: Topology-Aware Visual Representation Alignment",
+    "authors": "X. Yan, R. Sevastjanova, M. El-Assady, B. Wang",
+    "journal": "arXiv preprint arXiv:2605.25541",
+    "year": 2026,
+    "doi": "https://arxiv.org/abs/2605.25541",
+    "award": "",
+    "tags": [
+      "visualization",
+      "explainability",
+      "nlp"
+    ],
+    "figure": "/img/topoalign-teaser.jpg"
+  },
+  {
     "title": "Let Me Clarify: Interactive Modeling of Soft Attributes",
     "authors": "S. Holter, R. Sevastjanova, M. Benk, M. El-Assady",
     "journal": "arXiv preprint arXiv:2610.20227",
@@ -488,7 +502,7 @@
     "journal": "IEEE Trans. on Visualization and Computer Graphics",
     "year": 2017,
     "doi": "https://ieeexplore.ieee.org/document/8019825",
-    "award": "",
+    "award": "Best Paper Honorable Mention, VAST 2017",
     "tags": [
       "visualization",
       "text analysis"
