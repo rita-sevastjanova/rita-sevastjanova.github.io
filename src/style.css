@@ -673,6 +673,7 @@ h1 {
 .filters {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.4rem;
   margin-top: 2rem;
   margin-bottom: 1.2rem;
@@ -695,28 +696,90 @@ h1 {
 }
 
 .paper-list {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.75rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
   padding-bottom: 2.5rem;
 }
 
-.paper {
+.paper-list::before {
+  content: "";
+  position: absolute;
+  left: calc(3.6rem - 3px);
+  top: 1.15rem;
+  bottom: 2.5rem;
+  width: 1px;
+  background: #d9d9d9;
+}
+
+.paper-year {
+  display: grid;
+  grid-template-columns: 3.6rem minmax(0, 1fr);
+  column-gap: 1.15rem;
+}
+
+.paper-time {
+  position: sticky;
+  top: 5.2rem;
+  align-self: start;
+  z-index: 1;
   display: flex;
-  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.45rem;
+  height: 1.6rem;
+  margin-top: 0.35rem;
+}
+
+.paper-time-year {
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.paper-time-dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow: 0 0 0 4px #fff;
+}
+
+.paper-year-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem 0.9rem;
   min-width: 0;
+}
+
+.paper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15.5rem;
+  gap: 0.85rem;
+  align-items: stretch;
+  min-width: 0;
+  min-height: 168px;
+  padding: 0.5rem;
   border: 1px solid var(--line);
   background: #fff;
 }
 
 .paper-shot {
+  position: relative;
   display: block;
-  aspect-ratio: 4 / 3;
+  height: 100%;
+  min-height: 148px;
   overflow: hidden;
-  background: #f4f5f6;
+  background: #f3f3f3;
 }
 
 .paper-shot img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -724,15 +787,28 @@ h1 {
 }
 
 .paper-body {
-  padding: 0.65rem 0.75rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.35rem;
+  min-width: 0;
+  padding: 0.35rem 0.4rem 0.35rem 0;
+}
+
+.paper-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
 }
 
 .paper h2 {
-  margin: 0 0 0.3rem;
-  font-size: 0.95rem;
+  margin: 0;
+  font-size: 1rem;
   letter-spacing: -0.02em;
-  font-weight: 600;
-  line-height: 1.3;
+  font-weight: 400;
+  line-height: 1.25;
 }
 
 .paper h2 a {
@@ -744,17 +820,26 @@ h1 {
   color: var(--teal-deep);
 }
 
-.paper p { margin: 0.15rem 0; }
+.paper p { margin: 0; }
 
 .paper .authors {
-  font-size: 0.9rem;
-  line-height: 1.35;
+  color: #b5b5b5;
+  font-size: 0.92rem;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
 }
 
 .paper .venue {
-  font-size: 0.82rem;
+  color: #9a9a9a;
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
   line-height: 1.35;
+  text-transform: uppercase;
 }
+
+.paper .award { font-weight: 400; }
 
 .award {
   display: inline-flex;
@@ -1383,7 +1468,12 @@ body:has(#resume:not([hidden])) footer {
 
   .event-cards { grid-template-columns: 1fr; }
 
-  .paper-list { grid-template-columns: 1fr; }
+  .paper-list::before { left: calc(3.1rem - 3px); }
+  .paper-year { grid-template-columns: 3.1rem minmax(0, 1fr); }
+  .paper-year-cards { grid-template-columns: 1fr; }
+  .paper { grid-template-columns: 1fr; }
+  .paper-shot { aspect-ratio: 2.1 / 1; height: auto; min-height: 0; }
+  .paper-body { padding: 0.35rem 0.45rem 0.55rem; }
 
   .journey-copy {
     display: flex;

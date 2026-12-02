@@ -1,5 +1,20 @@
 [
   {
+    "title": "Exposing the Unsaid: Visualizing Hidden LLM Bias through Stochastic Path Aggregation",
+    "authors": "M. Pelossi, R. Sevastjanova, T. Spinner, M. El-Assady",
+    "journal": "IEEE Transactions on Visualization and Computer Graphics",
+    "year": 2026,
+    "doi": "https://arxiv.org/abs/2606.19344",
+    "award": "",
+    "tags": [
+      "visualization",
+      "bias",
+      "nlp",
+      "explainability"
+    ],
+    "figure": "/img/treetracer-teaser.jpg"
+  },
+  {
     "title": "TopoAlign: Topology-Aware Visual Representation Alignment",
     "authors": "X. Yan, R. Sevastjanova, M. El-Assady, B. Wang",
     "journal": "arXiv preprint arXiv:2605.25541",
@@ -259,7 +274,7 @@
       "active learning",
       "nlp"
     ],
-    "figure": "/img/papers/p16.jpg"
+    "figure": "/img/papers/p16.png"
   },
   {
     "title": "Revealing the Unwritten: Visual Investigation of Beam Search Trees to Address Language Model Prompting Challenges",
@@ -287,7 +302,7 @@
       "visualization",
       "text analysis"
     ],
-    "figure": "/img/papers/p18.jpg"
+    "figure": "/img/papers/p18.png"
   },
   {
     "title": "VisInReport: Complementing Visual Discourse Analytics Through Personalized Insight Reports",
@@ -507,7 +522,7 @@
       "visualization",
       "text analysis"
     ],
-    "figure": "/img/papers/p35.jpg"
+    "figure": "/img/papers/p35.png"
   },
   {
     "title": "NEREx: Named-Entity Relationship Exploration in Multi-Party Conversations",
