@@ -259,6 +259,20 @@ h1 {
   line-height: 1.45;
 }
 
+.lede-intro { margin-bottom: 0.35rem; }
+
+.mark {
+  padding: 0.02em 0.16em;
+  border-radius: 0.28em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.mark-internals { background: #f3e3a4; }
+.mark-biases { background: #f4d5e2; }
+.mark-outputs { background: #d5e6f4; }
+.mark-interaction { background: #d7ebc8; }
+
 .meta,
 .venue,
 .authors {
@@ -1457,18 +1471,43 @@ body:has(#resume:not([hidden])) footer {
   .nav-links.is-open { display: flex; }
 
   .hero {
-    grid-template-columns: 1fr;
-    justify-items: start;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    column-gap: 0.85rem;
+    row-gap: 0.4rem;
     padding-top: 1.6rem;
-    gap: 1.1rem;
   }
+
+  .hero-copy { display: contents; }
 
   .spotlight a { grid-template-columns: 1fr; }
   .spotlight-copy { padding: 1.6rem 1.3rem; }
 
   .portrait {
-    width: 148px;
-    height: 148px;
+    float: none;
+    grid-column: 1;
+    grid-row: 1;
+    width: 100px;
+    height: 100px;
+    margin: 0;
+  }
+
+  .hero .lede {
+    font-size: 1.05rem;
+    line-height: 1.4;
+  }
+
+  .lede-intro {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+  }
+
+  .hero .lede:not(.lede-intro),
+  .hero .meta,
+  .hero .links {
+    grid-column: 1 / -1;
   }
 
   h1 { font-size: 2rem; }
@@ -1545,6 +1584,25 @@ body:has(#resume:not([hidden])) footer {
   }
 
   .phase-wires { display: none; }
+}
+
+@media (min-width: 521px) and (max-width: 800px) {
+  .hero-copy { display: block; }
+
+  .portrait {
+    width: 120px;
+    height: 120px;
+  }
+
+  .lede-intro,
+  .hero .lede:not(.lede-intro),
+  .hero .meta,
+  .hero .links {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .lede-intro { margin-bottom: 0.35rem; }
 }
 
 @media (min-width: 801px) and (max-width: 1100px) {
