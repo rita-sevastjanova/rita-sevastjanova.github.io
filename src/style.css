@@ -268,10 +268,10 @@ h1 {
   -webkit-box-decoration-break: clone;
 }
 
-.mark-internals { background: #f3e3a4; }
-.mark-biases { background: #f4d5e2; }
-.mark-outputs { background: #d5e6f4; }
-.mark-interaction { background: #d7ebc8; }
+.mark-internals,
+.mark-biases,
+.mark-outputs,
+.mark-interaction { background: #e6e4e0; }
 
 .meta,
 .venue,
