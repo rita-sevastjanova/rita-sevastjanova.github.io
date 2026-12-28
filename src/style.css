@@ -54,11 +54,22 @@ footer {
   letter-spacing: -0.02em;
 }
 
-.brand img {
+.brand svg {
   width: 36px;
   height: 36px;
-  border-radius: 50%;
-  object-fit: cover;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.brand:hover svg,
+.brand:focus-visible svg {
+  transform: rotate(-10deg) scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand svg { transition: none; }
+  .brand:hover svg,
+  .brand:focus-visible svg { transform: none; }
 }
 
 .nav-links {
@@ -111,9 +122,16 @@ footer {
 
 .hero-copy { min-width: 0; }
 
-.hero-copy h1 {
-  margin: 0 0 0.85rem;
-  font-size: clamp(1.65rem, 2.6vw, 2.05rem);
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .portrait {
@@ -246,6 +264,8 @@ h1 {
 .authors {
   color: var(--muted);
 }
+
+.hero-copy .meta { color: var(--ink); }
 
 .meta {
   margin: 0 0 1.25rem;
@@ -1452,7 +1472,6 @@ body:has(#resume:not([hidden])) footer {
   }
 
   h1 { font-size: 2rem; }
-  .hero-copy h1 { font-size: 1.45rem; }
 
   .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));

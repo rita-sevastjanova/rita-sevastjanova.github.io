@@ -62,7 +62,7 @@ export const milestones = [
     projects: [
       { phase: "postdoc", name: "Elements of APN", years: "2024–2025", note: "Similarity metrics and explainable AI for comparing visual artworks, funded by ZHDK.", did: "Project lead. Applied similarity metrics and explainable AI, including saliency maps, to compare visual artworks." },
       { phase: "postdoc", name: "Personalized VA", years: "2025–now", note: "Natural language for ranking preferences, with the IVDA Lab at UZH, funded by SNF.", did: "Project lead and developer. Used natural language to elicit preferences in ranking tasks." },
-      { phase: "postdoc", name: "Artefacts of the Future", years: "2025–now", note: "Speculative medical sculptures you can talk with, with BioEthics lab at ETH Zurich, funded by SNF.", did: "Project lead and developer. Paired 3D-printed sculptures with chatbots tailored to each artefact." },
+      { phase: "postdoc", name: "Artefacts of the Future", years: "2025–now", note: "Shown at SNF Nostos in Athens, June 2026. Speculative medical sculptures you can talk with, with the BioEthics lab at ETH Zurich.", did: "Project lead and developer. Built the visitor conversations with each sculpture and the Ethical Aura drawn from those conversations." },
     ],
     papers: [
       { name: "LayerFlow", note: "How embedding geometries shift from layer to layer." },
