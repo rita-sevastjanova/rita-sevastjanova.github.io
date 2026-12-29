@@ -5,6 +5,7 @@
   --teal: #1b1b1b;
   --teal-deep: #1b1b1b;
   --max: 1120px;
+  --sans: "Instrument Sans", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -14,7 +15,9 @@ html, body {
   padding: 0;
   color: var(--ink);
   background: #fff;
-  font-family: Outfit, "Helvetica Neue", sans-serif;
+  font-family: var(--sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
 }
 
 body {
@@ -190,7 +193,7 @@ footer {
 .focus svg .stream {
   fill: var(--ink);
   stroke: none;
-  font-family: Outfit, "Helvetica Neue", sans-serif;
+  font-family: var(--sans);
   font-size: 11px;
   font-style: italic;
   font-weight: 500;
@@ -230,7 +233,7 @@ footer {
 .focus svg .note {
   fill: var(--ink);
   stroke: none;
-  font-family: Outfit, "Helvetica Neue", sans-serif;
+  font-family: var(--sans);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -247,6 +250,7 @@ footer {
 
 h1 {
   margin: 0 0 1rem;
+  font-family: var(--sans);
   font-size: clamp(2.4rem, 4.6vw, 3.3rem);
   line-height: 1.02;
   letter-spacing: -0.035em;
@@ -257,6 +261,19 @@ h1 {
   margin: 0 0 1rem;
   font-size: 1.2rem;
   line-height: 1.45;
+}
+
+.lede .mark {
+  color: inherit;
+  padding: 0 0.1em;
+  background-image: linear-gradient(transparent 66%, rgba(234, 196, 58, 0.55) 66%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-image 200ms cubic-bezier(0, 0.8, 0.13, 1);
+}
+
+.lede .mark:hover {
+  background-image: linear-gradient(rgba(234, 196, 58, 0.55), rgba(234, 196, 58, 0.55));
 }
 
 .meta,
@@ -270,6 +287,30 @@ h1 {
 .meta {
   margin: 0 0 1.25rem;
   line-height: 1.5;
+}
+
+.reach-out {
+  margin: 0 0 0.7rem;
+  line-height: 1.5;
+}
+
+.smile {
+  width: 1.48em;
+  height: 1.48em;
+  display: inline-block;
+  vertical-align: -0.34em;
+  margin-left: 0.12em;
+  color: var(--ink);
+  transition: transform 0.2s ease;
+}
+
+.reach-out:hover .smile {
+  transform: rotate(-12deg) scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .smile { transition: none; }
+  .reach-out:hover .smile { transform: none; }
 }
 
 .links {
@@ -327,6 +368,7 @@ h1 {
 
 .direction h3 {
   margin: 0 0 0.7rem;
+  font-family: var(--sans);
   font-size: 1.25rem;
   letter-spacing: -0.02em;
 }
@@ -369,6 +411,7 @@ h1 {
 .detail h2,
 .page-head h1 {
   margin: 0 0 0.4rem;
+  font-family: var(--sans);
   font-size: clamp(1.7rem, 3vw, 2.1rem);
   letter-spacing: -0.03em;
 }
@@ -376,7 +419,7 @@ h1 {
 .question {
   margin: 0 0 0.45rem;
   max-width: 40rem;
-  font-family: "Libre Baskerville", Georgia, serif;
+  font-family: var(--sans);
   font-style: italic;
   font-size: 1.05rem;
   line-height: 1.5;
@@ -420,6 +463,7 @@ h1 {
 .spotlight-copy h2 {
   margin: 0 0 0.85rem;
   color: #fff;
+  font-family: var(--sans);
   font-size: clamp(1.8rem, 3vw, 2.35rem);
   font-weight: 600;
   letter-spacing: -0.03em;
@@ -457,6 +501,7 @@ h1 {
 
 .featured h2 {
   margin: 0 0 1.1rem;
+  font-family: var(--sans);
   font-size: clamp(1.7rem, 3vw, 2.1rem);
   letter-spacing: -0.03em;
 }
@@ -477,6 +522,7 @@ h1 {
 
 .project-row h3 {
   margin: 0;
+  font-family: var(--sans);
   font-size: 1rem;
   font-weight: 650;
   letter-spacing: -0.02em;
@@ -626,6 +672,7 @@ h1 {
 
 .card h3 {
   margin: 0;
+  font-family: var(--sans);
   font-size: 0.92rem;
   letter-spacing: -0.02em;
   line-height: 1.25;
@@ -664,7 +711,7 @@ h1 {
 
 .event-title {
   margin: 0;
-  font-family: Outfit, "Helvetica Neue", sans-serif;
+  font-family: var(--sans);
   font-size: 0.82rem;
   line-height: 1.35;
   color: #404040;
@@ -705,7 +752,7 @@ h1 {
   color: var(--ink);
   border-radius: 999px;
   padding: 0.28rem 0.7rem;
-  font: 500 0.78rem Outfit, sans-serif;
+  font: 500 0.78rem var(--sans);
   cursor: pointer;
 }
 
@@ -825,6 +872,7 @@ h1 {
 
 .paper h2 {
   margin: 0;
+  font-family: var(--sans);
   font-size: 1rem;
   letter-spacing: -0.02em;
   font-weight: 400;
@@ -934,7 +982,7 @@ h1 {
 .pin.is-selected .pin-ring { stroke-width: 1.8; }
 
 .pin-label {
-  font-family: Outfit, "Helvetica Neue", sans-serif;
+  font-family: var(--sans);
   fill: #1b1b1b;
   stroke: #fff;
   stroke-width: 2px;
@@ -1492,11 +1540,19 @@ body:has(#resume:not([hidden])) footer {
 
   .event-cards { grid-template-columns: 1fr; }
 
-  .paper-list::before { left: calc(3.1rem - 3px); }
-  .paper-year { grid-template-columns: 3.1rem minmax(0, 1fr); }
+  .paper-list::before { display: none; }
+  .paper-year {
+    grid-template-columns: 1fr;
+    row-gap: 0.65rem;
+  }
+  .paper-time {
+    justify-content: flex-start;
+    margin-top: 0;
+  }
+  .paper-time-dot { display: none; }
   .paper-year-cards { grid-template-columns: 1fr; }
   .paper { grid-template-columns: 1fr; }
-  .paper-shot { aspect-ratio: 2.1 / 1; height: auto; min-height: 0; }
+  .paper-shot { aspect-ratio: 3 / 2; height: auto; min-height: 0; }
   .paper-body { padding: 0.35rem 0.45rem 0.55rem; }
 
   .journey-copy {
@@ -1565,5 +1621,9 @@ body:has(#resume:not([hidden])) footer {
   .journey-route.is-drawn {
     animation: none;
     stroke-dashoffset: 0;
+  }
+
+  .lede .mark {
+    transition: none;
   }
 }
