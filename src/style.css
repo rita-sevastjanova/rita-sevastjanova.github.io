@@ -1552,7 +1552,17 @@ body:has(#resume:not([hidden])) footer {
   .paper-time-dot { display: none; }
   .paper-year-cards { grid-template-columns: 1fr; }
   .paper { grid-template-columns: 1fr; }
-  .paper-shot { aspect-ratio: 3 / 2; height: auto; min-height: 0; }
+  .paper-shot {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .paper-shot::before {
+    content: "";
+    display: block;
+    padding-top: 66.666%;
+  }
   .paper-body { padding: 0.35rem 0.45rem 0.55rem; }
 
   .journey-copy {
